@@ -1,0 +1,6 @@
+{
+ "http://localhost:8081": {
+  "playing_ticks": 300,
+  "tick_seconds": 1.716
+ }
+}

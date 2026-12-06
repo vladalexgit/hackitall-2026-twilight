@@ -1,0 +1,16 @@
+{
+ "aggression": 0.8588,
+ "pickiness": 0.8741,
+ "reserve_ticks": 1.2059,
+ "value_share": 0.3737,
+ "price_bias": 0.8504,
+ "discount_floor": 0.6448,
+ "rating_goal": 0.003,
+ "discount_step": 0.0474,
+ "endgame_fraction": 0.0563,
+ "supply_margin": 1.0173,
+ "buffer_ticks": 0.3719,
+ "drill_headroom": 0.0053,
+ "crowd_factor": 1.5797,
+ "usable_capacity": 0.6631
+}

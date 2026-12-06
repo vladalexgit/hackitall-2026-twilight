@@ -1,0 +1,255 @@
+{
+ "zones": [
+  {
+   "id": 1,
+   "name": "Sandsong Ridge",
+   "population": 450,
+   "storeIds": [
+    10,
+    15,
+    18,
+    24
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Flint Ridge",
+   "population": 350,
+   "storeIds": [
+    2,
+    8,
+    16,
+    24
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Sandgrouse Basin",
+   "population": 400,
+   "storeIds": [
+    6,
+    9,
+    20,
+    21
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Sunflare Refuge",
+   "population": 390,
+   "storeIds": [
+    11,
+    17,
+    20,
+    22
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Hoopoe Ridge",
+   "population": 290,
+   "storeIds": [
+    3,
+    7,
+    14
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Aloe Refuge",
+   "population": 220,
+   "storeIds": [
+    3,
+    5,
+    12,
+    19
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Drywell Refuge",
+   "population": 290,
+   "storeIds": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Suncrest Reach",
+   "population": 290,
+   "storeIds": [
+    13,
+    19,
+    23
+   ]
+  }
+ ],
+ "stores": [
+  {
+   "id": 1,
+   "name": "Goldsand Trading Post",
+   "shelf": 310
+  },
+  {
+   "id": 2,
+   "name": "Dustveil Trade Depot",
+   "shelf": 350
+  },
+  {
+   "id": 3,
+   "name": "Addax Dry Goods",
+   "shelf": 310
+  },
+  {
+   "id": 4,
+   "name": "Sandgrouse Caravan Market",
+   "shelf": 310
+  },
+  {
+   "id": 5,
+   "name": "Aloe Water Market",
+   "shelf": 310
+  },
+  {
+   "id": 6,
+   "name": "Sunstone Trading Post",
+   "shelf": 400
+  },
+  {
+   "id": 7,
+   "name": "Juniper Water Market",
+   "shelf": 310
+  },
+  {
+   "id": 8,
+   "name": "Cinder Night Market",
+   "shelf": 350
+  },
+  {
+   "id": 9,
+   "name": "White Cliff Caravan Market",
+   "shelf": 400
+  },
+  {
+   "id": 10,
+   "name": "Ginger Salt Shop",
+   "shelf": 440
+  },
+  {
+   "id": 11,
+   "name": "Basalt Outfitter",
+   "shelf": 390
+  },
+  {
+   "id": 12,
+   "name": "Duneshade Trade Depot",
+   "shelf": 220
+  },
+  {
+   "id": 13,
+   "name": "Ashfall Waystation",
+   "shelf": 310
+  },
+  {
+   "id": 14,
+   "name": "Gazelle Water Market",
+   "shelf": 310
+  },
+  {
+   "id": 15,
+   "name": "Gazelle Supply Counter",
+   "shelf": 440
+  },
+  {
+   "id": 16,
+   "name": "Heat Haze Provision House",
+   "shelf": 350
+  },
+  {
+   "id": 17,
+   "name": "Mesquite Market Hall",
+   "shelf": 390
+  },
+  {
+   "id": 18,
+   "name": "Sandfire Exchange",
+   "shelf": 440
+  },
+  {
+   "id": 19,
+   "name": "Creosote Dry Goods",
+   "shelf": 310
+  },
+  {
+   "id": 20,
+   "name": "Badlands Spice Vault",
+   "shelf": 400
+  },
+  {
+   "id": 21,
+   "name": "Mirage Trading Post",
+   "shelf": 400
+  },
+  {
+   "id": 22,
+   "name": "Mesa Salt Shop",
+   "shelf": 390
+  },
+  {
+   "id": 23,
+   "name": "Gazelle Trading Post",
+   "shelf": 310
+  },
+  {
+   "id": 24,
+   "name": "Malachite Salt Shop",
+   "shelf": 440
+  }
+ ],
+ "suppliers": [
+  {
+   "id": 1,
+   "name": "Amber Supply Cooperative",
+   "price": 23,
+   "capacity": 746
+  },
+  {
+   "id": 2,
+   "name": "Sandfire Spice Company",
+   "price": 18,
+   "capacity": 593
+  },
+  {
+   "id": 3,
+   "name": "Lantern Carriers",
+   "price": 22,
+   "capacity": 724
+  },
+  {
+   "id": 4,
+   "name": "Mirage Caravan",
+   "price": 19,
+   "capacity": 621
+  },
+  {
+   "id": 5,
+   "name": "Saltglass Supply Cooperative",
+   "price": 23,
+   "capacity": 757
+  },
+  {
+   "id": 6,
+   "name": "Dawnfire Caravan",
+   "price": 24,
+   "capacity": 793
+  },
+  {
+   "id": 7,
+   "name": "Frankincense Trade Combine",
+   "price": 24,
+   "capacity": 793
+  }
+ ]
+}

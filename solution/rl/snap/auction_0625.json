@@ -1,0 +1,205 @@
+{
+ "params": {
+  "bot": "hive",
+  "role": "blocker",
+  "cheap_grab": 0.0538,
+  "block_top": 2,
+  "block_spend": 0.7951,
+  "block_worth": 0.6748,
+  "future_trust": 0.9503,
+  "future_discount": 0.5078,
+  "heat_prior": 0.7492,
+  "worth_cap": 0.5673,
+  "market_anchor": 0.3245,
+  "prime_shade": 0.8384,
+  "rival_share": 0.6442,
+  "late_rounds": 11,
+  "late_share": 0.5694,
+  "stretch_reserve": 0.0446,
+  "stretch_worth": 17.2001,
+  "reserve_ticks": 0.9813,
+  "snipe_jump": 0.1146,
+  "snipe_pad": 388.328
+ },
+ "history": [
+  {
+   "generation": 1,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.1949476187183266,
+    "top3": 0.22916666666666666,
+    "first": 0.09375,
+    "bottom_half": 0.2604166666666667,
+    "outposts": 1.9583333333333333
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5435452137937935,
+    "top3": 0.3958333333333333,
+    "first": 0.20833333333333334,
+    "bottom_half": 0.17708333333333334,
+    "outposts": 2.0
+   },
+   "elite": 1.3935862187423735
+  },
+  {
+   "generation": 2,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.3963351242491682,
+    "top3": 0.3958333333333333,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.15625,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5954871041130418,
+    "top3": 0.5208333333333334,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.125,
+    "outposts": 2.0
+   },
+   "elite": 1.4782409319809249
+  },
+  {
+   "generation": 3,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.3825386796648982,
+    "top3": 0.3854166666666667,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.125,
+    "outposts": 1.9895833333333333
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5350877790838264,
+    "top3": 0.4583333333333333,
+    "first": 0.19791666666666666,
+    "bottom_half": 0.09375,
+    "outposts": 2.0
+   },
+   "elite": 1.4485115991097983
+  },
+  {
+   "generation": 4,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.4738695021052974,
+    "top3": 0.3854166666666667,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.09375,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.6563343372273447,
+    "top3": 0.5,
+    "first": 0.20833333333333334,
+    "bottom_half": 0.11458333333333333,
+    "outposts": 2.0
+   },
+   "elite": 1.5622774958959926
+  },
+  {
+   "generation": 5,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5193352445219155,
+    "top3": 0.40625,
+    "first": 0.13541666666666666,
+    "bottom_half": 0.15625,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.6627935598104833,
+    "top3": 0.4895833333333333,
+    "first": 0.19791666666666666,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "elite": 1.6123085463246207
+  },
+  {
+   "generation": 6,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.45013176345127,
+    "top3": 0.4270833333333333,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5757967865681994,
+    "top3": 0.4791666666666667,
+    "first": 0.16666666666666666,
+    "bottom_half": 0.08333333333333333,
+    "outposts": 2.0
+   },
+   "elite": 1.5039415203464255
+  },
+  {
+   "generation": 7,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.4744266915372792,
+    "top3": 0.5208333333333334,
+    "first": 0.17708333333333334,
+    "bottom_half": 0.052083333333333336,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5424227285233123,
+    "top3": 0.53125,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.09375,
+    "outposts": 2.0
+   },
+   "elite": 1.5071260574597032
+  },
+  {
+   "generation": 8,
+   "centre": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.4907966426951094,
+    "top3": 0.4270833333333333,
+    "first": 0.11458333333333333,
+    "bottom_half": 0.1875,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 96,
+    "failed": 0,
+    "score": 1.5980017455780668,
+    "top3": 0.40625,
+    "first": 0.11458333333333333,
+    "bottom_half": 0.1875,
+    "outposts": 2.0
+   },
+   "elite": 1.5311029014113162
+  }
+ ],
+ "space": "auction",
+ "games": 96,
+ "population": 48
+}

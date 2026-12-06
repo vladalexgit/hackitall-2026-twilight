@@ -1,0 +1,4461 @@
+[
+  {
+    "file": "sweep-001.zip",
+    "mapName": "T Sweep 001",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 500 customers per house, demand 4.0 per customer; base price 300, one cheap giant drill, 3 drills at 1.6x peak demand; 6 outposts per tribe, overlap four, tribe sizes steep +-37%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 3,
+      "population": 6870,
+      "populationMinMax": [
+        160,
+        1770
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        7
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 25,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 15,
+        "2": 14,
+        "3": 6,
+        "4": 5
+      },
+      "shelfMinMax": [
+        40,
+        440
+      ],
+      "drillPriceMinMax": [
+        195,
+        360
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 43967,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-002.zip",
+    "mapName": "T Sweep 002",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 100 customers per house, demand 2.5 per customer; base price 6, one cheap giant drill, 3 drills at 1.13x peak demand; 10 outposts per tribe, overlap heavy, tribe sizes steep +-0%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 3,
+      "population": 1290,
+      "populationMinMax": [
+        80,
+        460
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 18,
+        "3": 8
+      },
+      "shelfMinMax": [
+        20,
+        120
+      ],
+      "drillPriceMinMax": [
+        4,
+        7
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 3644,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-003.zip",
+    "mapName": "T Sweep 003",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 500 customers per house, demand 2.5 per customer; base price 22, all drills the same price, 3 drills at 0.8x peak demand; 6 outposts per tribe, overlap none, tribe sizes mega +-70%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 3,
+      "population": 10200,
+      "populationMinMax": [
+        550,
+        4310
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        140,
+        1080
+      ],
+      "drillPriceMinMax": [
+        22,
+        22
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 20400,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-004.zip",
+    "mapName": "T Sweep 004",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 900 customers per house, demand 1.2 per customer; base price 55 (random), drill price ladder 19-149, 7 drills at 1.6x peak demand; 2 outposts per tribe, overlap standard, tribe sizes even +-37%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 24,
+      "drills": 7,
+      "population": 37780,
+      "populationMinMax": [
+        1130,
+        2050
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        1630,
+        13530
+      ],
+      "drillPriceMinMax": [
+        19,
+        149
+      ],
+      "reservationPrice": 200.1,
+      "drillCapacity": 72538,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-005.zip",
+    "mapName": "T Sweep 005",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 500 customers per house, demand 1.66 per customer; base price 310 (random), one cheap giant drill, 7 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap five, tribe sizes even +-70%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 102,
+      "drills": 7,
+      "population": 10230,
+      "populationMinMax": [
+        30,
+        170
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 72,
+      "multiTribeOutposts": 37,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 3,
+        "2": 7,
+        "3": 11,
+        "4": 13,
+        "5": 6
+      },
+      "shelfMinMax": [
+        20,
+        80
+      ],
+      "drillPriceMinMax": [
+        202,
+        434
+      ],
+      "reservationPrice": 1102.7,
+      "drillCapacity": 19190,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-006.zip",
+    "mapName": "T Sweep 006",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 900 customers per house, demand 4.0 per customer; base price 2, drill prices +-20%, 7 drills at 3.0x peak demand; 6 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 7,
+      "population": 22510,
+      "populationMinMax": [
+        1390,
+        8030
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        2780,
+        16060
+      ],
+      "drillPriceMinMax": [
+        2,
+        2
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 270120,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-007.zip",
+    "mapName": "T Sweep 007",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 1.2 per customer; base price 2, drill price ladder 1-5, 10 drills at 1.13x peak demand; 10 outposts per tribe, overlap shared, tribe sizes steep +-70%; shelves 2.0x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 6,
+      "drills": 10,
+      "population": 4790,
+      "populationMinMax": [
+        380,
+        1950
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 22,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 18,
+        "2": 22
+      },
+      "shelfMinMax": [
+        160,
+        5270
+      ],
+      "drillPriceMinMax": [
+        1,
+        5
+      ],
+      "reservationPrice": 6.9,
+      "drillCapacity": 6495,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-008.zip",
+    "mapName": "T Sweep 008",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 335 customers per house, demand 2.5 per customer; base price 22, drill price ladder 8-59, 10 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap none, tribe sizes even +-37%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 31,
+      "drills": 10,
+      "population": 3200,
+      "populationMinMax": [
+        70,
+        150
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 22,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        140,
+        300
+      ],
+      "drillPriceMinMax": [
+        8,
+        59
+      ],
+      "reservationPrice": 78.6,
+      "drillCapacity": 9040,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-009.zip",
+    "mapName": "T Sweep 009",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 335 customers per house, demand 1.2 per customer; base price 6, drill prices +-20%, 15 drills at 1.6x peak demand; 1.3 outposts per tribe, overlap four, tribe sizes even +-70%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 64,
+      "drills": 15,
+      "population": 4100,
+      "populationMinMax": [
+        20,
+        120
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 45,
+      "multiTribeOutposts": 23,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 17,
+        "2": 10,
+        "3": 6,
+        "4": 7
+      },
+      "shelfMinMax": [
+        50,
+        620
+      ],
+      "drillPriceMinMax": [
+        5,
+        7
+      ],
+      "reservationPrice": 17.0,
+      "drillCapacity": 7871,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-010.zip",
+    "mapName": "T Sweep 010",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 100 customers per house, demand 1.66 per customer; base price 80, drill price ladder 28-216, 7 drills at 0.8x peak demand; 10 outposts per tribe, overlap four, tribe sizes even +-70%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 9,
+      "drills": 7,
+      "population": 1250,
+      "populationMinMax": [
+        70,
+        190
+      ],
+      "outpostsPerTribeMinMax": [
+        9,
+        10
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 25,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 15,
+        "2": 12,
+        "3": 5,
+        "4": 8
+      },
+      "shelfMinMax": [
+        280,
+        760
+      ],
+      "drillPriceMinMax": [
+        28,
+        216
+      ],
+      "reservationPrice": 291.0,
+      "drillCapacity": 1660,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-011.zip",
+    "mapName": "T Sweep 011",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 335 customers per house, demand 1.2 per customer; base price 2, one cheap giant drill, 10 drills at 3.0x peak demand; 10 outposts per tribe, overlap heavy, tribe sizes steep +-37%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 10,
+      "population": 15190,
+      "populationMinMax": [
+        700,
+        6320
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 19,
+        "3": 7
+      },
+      "shelfMinMax": [
+        70,
+        2230
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 7.5,
+      "drillCapacity": 54688,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-012.zip",
+    "mapName": "T Sweep 012",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 100 customers per house, demand 2.5 per customer; base price 204 (random), random drill prices 59-1007, 10 drills at 1.6x peak demand; 2 outposts per tribe, overlap heavy, tribe sizes steep +-70%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 38,
+      "drills": 10,
+      "population": 1280,
+      "populationMinMax": [
+        10,
+        160
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 29,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 11,
+        "2": 21,
+        "3": 8
+      },
+      "shelfMinMax": [
+        20,
+        810
+      ],
+      "drillPriceMinMax": [
+        59,
+        1007
+      ],
+      "reservationPrice": 1176.0,
+      "drillCapacity": 5120,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-013.zip",
+    "mapName": "T Sweep 013",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 900 customers per house, demand 4.0 per customer; base price 22, drill price ladder 8-59, 10 drills at 1.13x peak demand; 10 outposts per tribe, overlap heavy, tribe sizes even +-37%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 10,
+      "population": 36350,
+      "populationMinMax": [
+        3430,
+        6520
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 27,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 13,
+        "2": 21,
+        "3": 6
+      },
+      "shelfMinMax": [
+        13720,
+        26080
+      ],
+      "drillPriceMinMax": [
+        8,
+        59
+      ],
+      "reservationPrice": 78.6,
+      "drillCapacity": 164302,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-014.zip",
+    "mapName": "T Sweep 014",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 100 customers per house, demand 2.5 per customer; base price 7 (random), random drill prices 1-34, 15 drills at 3.0x peak demand; 6 outposts per tribe, overlap none, tribe sizes mega +-37%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 15,
+      "population": 1000,
+      "populationMinMax": [
+        70,
+        390
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        50,
+        520
+      ],
+      "drillPriceMinMax": [
+        1,
+        34
+      ],
+      "reservationPrice": 32.2,
+      "drillCapacity": 7500,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-015.zip",
+    "mapName": "T Sweep 015",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 100 customers per house, demand 1.2 per customer; base price 6, one cheap giant drill, 15 drills at 1.6x peak demand; 6 outposts per tribe, overlap none, tribe sizes even +-37%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 15,
+      "population": 1120,
+      "populationMinMax": [
+        130,
+        190
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        60,
+        100
+      ],
+      "drillPriceMinMax": [
+        4,
+        11
+      ],
+      "reservationPrice": 25.6,
+      "drillCapacity": 2148,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-016.zip",
+    "mapName": "T Sweep 016",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 335 customers per house, demand 0.7 per customer; base price 6, all drills the same price, 15 drills at 0.45x peak demand; 4 outposts per tribe, overlap shared, tribe sizes even +-70%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 15,
+      "population": 5480,
+      "populationMinMax": [
+        120,
+        640
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 17,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 23,
+        "2": 17
+      },
+      "shelfMinMax": [
+        30,
+        230
+      ],
+      "drillPriceMinMax": [
+        6,
+        6
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 1725,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-017.zip",
+    "mapName": "T Sweep 017",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 900 customers per house, demand 2.5 per customer; base price 300, random drill prices 820-820, 1 drill at 3.0x peak demand; 2 outposts per tribe, overlap shared, tribe sizes steep +-70%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 30,
+      "drills": 1,
+      "population": 17860,
+      "populationMinMax": [
+        60,
+        5110
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 21,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 19,
+        "2": 21
+      },
+      "shelfMinMax": [
+        30,
+        2560
+      ],
+      "drillPriceMinMax": [
+        820,
+        820
+      ],
+      "reservationPrice": 2460.0,
+      "drillCapacity": 133950,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-018.zip",
+    "mapName": "T Sweep 018",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 200 customers per house, demand 1.2 per customer; base price 3 (random), one cheap giant drill, 3 drills at 0.45x peak demand; 2 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 25,
+      "drills": 3,
+      "population": 1840,
+      "populationMinMax": [
+        20,
+        130
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        2
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 10,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 30,
+        "2": 10
+      },
+      "shelfMinMax": [
+        80,
+        520
+      ],
+      "drillPriceMinMax": [
+        2,
+        4
+      ],
+      "reservationPrice": 9.0,
+      "drillCapacity": 993,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-019.zip",
+    "mapName": "T Sweep 019",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 500 customers per house, demand 4.0 per customer; base price 22, random drill prices 4-67, 15 drills at 1.6x peak demand; 10 outposts per tribe, overlap five, tribe sizes steep +-0%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 15,
+      "population": 12520,
+      "populationMinMax": [
+        320,
+        3440
+      ],
+      "outpostsPerTribeMinMax": [
+        8,
+        13
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 37,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 3,
+        "2": 4,
+        "3": 11,
+        "4": 14,
+        "5": 8
+      },
+      "shelfMinMax": [
+        270,
+        4330
+      ],
+      "drillPriceMinMax": [
+        4,
+        67
+      ],
+      "reservationPrice": 65.6,
+      "drillCapacity": 80130,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-020.zip",
+    "mapName": "T Sweep 020",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 335 customers per house, demand 2.5 per customer; base price 115 (random), drill price ladder 40-311, 10 drills at 0.8x peak demand; 6 outposts per tribe, overlap shared, tribe sizes even +-0%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 9,
+      "drills": 10,
+      "population": 4320,
+      "populationMinMax": [
+        480,
+        480
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 13,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 27,
+        "2": 13
+      },
+      "shelfMinMax": [
+        530,
+        1370
+      ],
+      "drillPriceMinMax": [
+        40,
+        311
+      ],
+      "reservationPrice": 411.3,
+      "drillCapacity": 8640,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-021.zip",
+    "mapName": "T Sweep 021",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 0.7 per customer; base price 300, drill price ladder 105-810, 7 drills at 0.8x peak demand; 6 outposts per tribe, overlap five, tribe sizes mega +-70%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 22,
+      "drills": 7,
+      "population": 8230,
+      "populationMinMax": [
+        110,
+        2220
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        8
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 35,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 7,
+        "3": 8,
+        "4": 10,
+        "5": 10
+      },
+      "shelfMinMax": [
+        80,
+        3700
+      ],
+      "drillPriceMinMax": [
+        105,
+        810
+      ],
+      "reservationPrice": 1092.0,
+      "drillCapacity": 4609,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-022.zip",
+    "mapName": "T Sweep 022",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 100 customers per house, demand 0.7 per customer; base price 2, random drill prices 1-7, 3 drills at 1.6x peak demand; 6 outposts per tribe, overlap standard, tribe sizes steep +-70%; shelves 2.0x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 8,
+      "drills": 3,
+      "population": 2520,
+      "populationMinMax": [
+        60,
+        1010
+      ],
+      "outpostsPerTribeMinMax": [
+        6,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        30,
+        3220
+      ],
+      "drillPriceMinMax": [
+        1,
+        7
+      ],
+      "reservationPrice": 13.0,
+      "drillCapacity": 2823,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-023.zip",
+    "mapName": "T Sweep 023",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 335 customers per house, demand 1.2 per customer; base price 2, drill prices +-20%, 10 drills at 1.13x peak demand; one tribe for all outposts, overlap heavy, tribe sizes even +-37%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 10,
+      "population": 6890,
+      "populationMinMax": [
+        3350,
+        3540
+      ],
+      "outpostsPerTribeMinMax": [
+        37,
+        37
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 34,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 6,
+        "2": 34
+      },
+      "shelfMinMax": [
+        760,
+        6120
+      ],
+      "drillPriceMinMax": [
+        2,
+        2
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 9344,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-024.zip",
+    "mapName": "T Sweep 024",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 2.5 per customer; base price 300, drill prices +-45%, 15 drills at 1.6x peak demand; 4 outposts per tribe, overlap shared, tribe sizes even +-70%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 15,
+      "drills": 15,
+      "population": 3890,
+      "populationMinMax": [
+        90,
+        440
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 20,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 20,
+        "2": 20
+      },
+      "shelfMinMax": [
+        70,
+        740
+      ],
+      "drillPriceMinMax": [
+        177,
+        435
+      ],
+      "reservationPrice": 1017.0,
+      "drillCapacity": 15559,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-025.zip",
+    "mapName": "T Sweep 025",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 500 customers per house, demand 1.66 per customer; base price 22, drill prices +-20%, 10 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap standard, tribe sizes even +-37%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 38,
+      "drills": 10,
+      "population": 19790,
+      "populationMinMax": [
+        340,
+        680
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 27,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        170,
+        340
+      ],
+      "drillPriceMinMax": [
+        19,
+        25
+      ],
+      "reservationPrice": 65.7,
+      "drillCapacity": 37123,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-026.zip",
+    "mapName": "T Sweep 026",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 335 customers per house, demand 1.66 per customer; base price 300, random drill prices 96-504, 3 drills at 3.0x peak demand; one tribe for all outposts, overlap heavy, tribe sizes mega +-70%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 3,
+      "population": 5220,
+      "populationMinMax": [
+        1020,
+        4200
+      ],
+      "outpostsPerTribeMinMax": [
+        36,
+        37
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 33,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 7,
+        "2": 33
+      },
+      "shelfMinMax": [
+        970,
+        5970
+      ],
+      "drillPriceMinMax": [
+        96,
+        504
+      ],
+      "reservationPrice": 714.0,
+      "drillCapacity": 25995,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-027.zip",
+    "mapName": "T Sweep 027",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 100 customers per house, demand 0.7 per customer; base price 22, all drills the same price, 1 drill at 1.6x peak demand; 4 outposts per tribe, overlap none, tribe sizes steep +-37%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 1,
+      "population": 2050,
+      "populationMinMax": [
+        70,
+        670
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        20,
+        170
+      ],
+      "drillPriceMinMax": [
+        22,
+        22
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 2296,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-028.zip",
+    "mapName": "T Sweep 028",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 1.66 per customer; base price 22, drill prices +-45%, 7 drills at 3.0x peak demand; 10 outposts per tribe, overlap shared, tribe sizes even +-0%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 6,
+      "drills": 7,
+      "population": 4020,
+      "populationMinMax": [
+        670,
+        670
+      ],
+      "outpostsPerTribeMinMax": [
+        9,
+        10
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 17,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 23,
+        "2": 17
+      },
+      "shelfMinMax": [
+        340,
+        340
+      ],
+      "drillPriceMinMax": [
+        13,
+        30
+      ],
+      "reservationPrice": 62.6,
+      "drillCapacity": 20020,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-029.zip",
+    "mapName": "T Sweep 029",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 100 customers per house, demand 1.2 per customer; base price 6, drill prices +-45%, 10 drills at 0.45x peak demand; 4 outposts per tribe, overlap shared, tribe sizes even +-0%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 15,
+      "drills": 10,
+      "population": 4050,
+      "populationMinMax": [
+        270,
+        270
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 20,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 20,
+        "2": 20
+      },
+      "shelfMinMax": [
+        240,
+        1940
+      ],
+      "drillPriceMinMax": [
+        3,
+        8
+      ],
+      "reservationPrice": 15.0,
+      "drillCapacity": 2188,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-030.zip",
+    "mapName": "T Sweep 030",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 900 customers per house, demand 1.66 per customer; base price 80, random drill prices 49-49, 1 drill at 0.8x peak demand; 6 outposts per tribe, overlap shared, tribe sizes mega +-37%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 1,
+      "population": 22560,
+      "populationMinMax": [
+        950,
+        10860
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 19,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 21,
+        "2": 19
+      },
+      "shelfMinMax": [
+        480,
+        5430
+      ],
+      "drillPriceMinMax": [
+        49,
+        49
+      ],
+      "reservationPrice": 147.0,
+      "drillCapacity": 29960,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-031.zip",
+    "mapName": "T Sweep 031",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 500 customers per house, demand 4.0 per customer; base price 2, drill prices +-45%, 7 drills at 1.13x peak demand; 4 outposts per tribe, overlap shared, tribe sizes mega +-70%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 15,
+      "drills": 7,
+      "population": 25150,
+      "populationMinMax": [
+        300,
+        11580
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 19,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 21,
+        "2": 19
+      },
+      "shelfMinMax": [
+        190,
+        15960
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 5.6,
+      "drillCapacity": 113676,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-032.zip",
+    "mapName": "T Sweep 032",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 500 customers per house, demand 1.2 per customer; base price 80, random drill prices 35-163, 3 drills at 0.45x peak demand; one tribe for all outposts, overlap heavy, tribe sizes steep +-37%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 3,
+      "population": 7740,
+      "populationMinMax": [
+        3050,
+        4690
+      ],
+      "outpostsPerTribeMinMax": [
+        37,
+        37
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 34,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 6,
+        "2": 34
+      },
+      "shelfMinMax": [
+        230,
+        2040
+      ],
+      "drillPriceMinMax": [
+        35,
+        163
+      ],
+      "reservationPrice": 354.0,
+      "drillCapacity": 4179,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-033.zip",
+    "mapName": "T Sweep 033",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 900 customers per house, demand 4.0 per customer; base price 22, one cheap giant drill, 15 drills at 1.6x peak demand; 4 outposts per tribe, overlap five, tribe sizes even +-0%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 30,
+      "drills": 15,
+      "population": 14400,
+      "populationMinMax": [
+        480,
+        480
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 37,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 3,
+        "2": 11,
+        "3": 13,
+        "4": 9,
+        "5": 4
+      },
+      "shelfMinMax": [
+        560,
+        3400
+      ],
+      "drillPriceMinMax": [
+        14,
+        40
+      ],
+      "reservationPrice": 93.6,
+      "drillCapacity": 92164,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-034.zip",
+    "mapName": "T Sweep 034",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 500 customers per house, demand 2.5 per customer; base price 6, drill price ladder 2-16, 15 drills at 0.45x peak demand; 2 outposts per tribe, overlap shared, tribe sizes mega +-37%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 28,
+      "drills": 15,
+      "population": 7140,
+      "populationMinMax": [
+        110,
+        2330
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        2
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 16,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 24,
+        "2": 16
+      },
+      "shelfMinMax": [
+        120,
+        16390
+      ],
+      "drillPriceMinMax": [
+        2,
+        16
+      ],
+      "reservationPrice": 21.0,
+      "drillCapacity": 8033,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-035.zip",
+    "mapName": "T Sweep 035",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 500 customers per house, demand 4.0 per customer; base price 22, drill prices +-45%, 15 drills at 0.8x peak demand; 2 outposts per tribe, overlap four, tribe sizes even +-0%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 46,
+      "drills": 15,
+      "population": 12420,
+      "populationMinMax": [
+        270,
+        270
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 3,
+      "multiTribeOutposts": 24,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 16,
+        "2": 7,
+        "3": 6,
+        "4": 11
+      },
+      "shelfMinMax": [
+        140,
+        140
+      ],
+      "drillPriceMinMax": [
+        14,
+        31
+      ],
+      "reservationPrice": 70.6,
+      "drillCapacity": 39744,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-036.zip",
+    "mapName": "T Sweep 036",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 100 customers per house, demand 0.7 per customer; base price 6, all drills the same price, 7 drills at 0.45x peak demand; 10 outposts per tribe, overlap four, tribe sizes even +-70%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 9,
+      "drills": 7,
+      "population": 1640,
+      "populationMinMax": [
+        110,
+        220
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 25,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 15,
+        "2": 8,
+        "3": 7,
+        "4": 10
+      },
+      "shelfMinMax": [
+        200,
+        620
+      ],
+      "drillPriceMinMax": [
+        6,
+        6
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 518,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-037.zip",
+    "mapName": "T Sweep 037",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 335 customers per house, demand 2.5 per customer; base price 300, drill prices +-45%, 7 drills at 1.6x peak demand; 2 outposts per tribe, overlap four, tribe sizes even +-37%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 44,
+      "drills": 7,
+      "population": 3250,
+      "populationMinMax": [
+        50,
+        100
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 1,
+      "multiTribeOutposts": 27,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 13,
+        "2": 15,
+        "3": 4,
+        "4": 8
+      },
+      "shelfMinMax": [
+        100,
+        200
+      ],
+      "drillPriceMinMax": [
+        210,
+        431
+      ],
+      "reservationPrice": 909.4,
+      "drillCapacity": 13000,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-038.zip",
+    "mapName": "T Sweep 038",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 200 customers per house, demand 1.66 per customer; base price 80, drill prices +-20%, 3 drills at 1.6x peak demand; 4 outposts per tribe, overlap heavy, tribe sizes mega +-70%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 20,
+      "drills": 3,
+      "population": 4430,
+      "populationMinMax": [
+        70,
+        1480
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 31,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 9,
+        "2": 20,
+        "3": 11
+      },
+      "shelfMinMax": [
+        20,
+        620
+      ],
+      "drillPriceMinMax": [
+        70,
+        94
+      ],
+      "reservationPrice": 240.0,
+      "drillCapacity": 11766,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-039.zip",
+    "mapName": "T Sweep 039",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 335 customers per house, demand 1.66 per customer; base price 292 (random), one cheap giant drill, 1 drill at 0.45x peak demand; 10 outposts per tribe, overlap five, tribe sizes mega +-70%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 1,
+      "population": 9900,
+      "populationMinMax": [
+        200,
+        4620
+      ],
+      "outpostsPerTribeMinMax": [
+        8,
+        13
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 37,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 3,
+        "2": 8,
+        "3": 7,
+        "4": 14,
+        "5": 8
+      },
+      "shelfMinMax": [
+        140,
+        2310
+      ],
+      "drillPriceMinMax": [
+        190,
+        190
+      ],
+      "reservationPrice": 570.0,
+      "drillCapacity": 7395,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-040.zip",
+    "mapName": "T Sweep 040",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 500 customers per house, demand 0.7 per customer; base price 6, drill price ladder 2-2, 1 drill at 0.45x peak demand; one tribe for all outposts, overlap four, tribe sizes mega +-37%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 1,
+      "population": 11540,
+      "populationMinMax": [
+        3850,
+        7690
+      ],
+      "outpostsPerTribeMinMax": [
+        32,
+        32
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 24,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 16,
+        "2": 24
+      },
+      "shelfMinMax": [
+        2650,
+        10740
+      ],
+      "drillPriceMinMax": [
+        2,
+        2
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 3635,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-041.zip",
+    "mapName": "T Sweep 041",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 0.7 per customer; base price 2, drill prices +-45%, 15 drills at 1.6x peak demand; 1.3 outposts per tribe, overlap heavy, tribe sizes even +-0%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 59,
+      "drills": 15,
+      "population": 8850,
+      "populationMinMax": [
+        150,
+        150
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 41,
+      "multiTribeOutposts": 29,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 11,
+        "2": 21,
+        "3": 8
+      },
+      "shelfMinMax": [
+        600,
+        600
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 9911,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-042.zip",
+    "mapName": "T Sweep 042",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 335 customers per house, demand 4.0 per customer; base price 22, drill prices +-20%, 1 drill at 0.45x peak demand; one tribe for all outposts, overlap heavy, tribe sizes mega +-37%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 1,
+      "population": 5060,
+      "populationMinMax": [
+        1400,
+        3660
+      ],
+      "outpostsPerTribeMinMax": [
+        36,
+        37
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 33,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 7,
+        "2": 33
+      },
+      "shelfMinMax": [
+        1670,
+        10570
+      ],
+      "drillPriceMinMax": [
+        20,
+        20
+      ],
+      "reservationPrice": 60.0,
+      "drillCapacity": 9108,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-043.zip",
+    "mapName": "T Sweep 043",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 500 customers per house, demand 2.5 per customer; base price 300, random drill prices 67-854, 10 drills at 0.45x peak demand; 4 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 10,
+      "population": 6490,
+      "populationMinMax": [
+        250,
+        2020
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        130,
+        3600
+      ],
+      "drillPriceMinMax": [
+        67,
+        854
+      ],
+      "reservationPrice": 704.7,
+      "drillCapacity": 7300,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-044.zip",
+    "mapName": "T Sweep 044",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 200 customers per house, demand 0.7 per customer; base price 2, drill price ladder 1-5, 3 drills at 1.6x peak demand; 10 outposts per tribe, overlap heavy, tribe sizes mega +-0%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 3,
+      "population": 3200,
+      "populationMinMax": [
+        320,
+        1280
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 25,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 15,
+        "2": 17,
+        "3": 8
+      },
+      "shelfMinMax": [
+        40,
+        990
+      ],
+      "drillPriceMinMax": [
+        1,
+        5
+      ],
+      "reservationPrice": 8.0,
+      "drillCapacity": 3584,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-045.zip",
+    "mapName": "T Sweep 045",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 0.7 per customer; base price 22, drill prices +-45%, 7 drills at 0.8x peak demand; 4 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 7,
+      "population": 4010,
+      "populationMinMax": [
+        160,
+        1240
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        640,
+        4960
+      ],
+      "drillPriceMinMax": [
+        15,
+        31
+      ],
+      "reservationPrice": 70.7,
+      "drillCapacity": 2246,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-046.zip",
+    "mapName": "T Sweep 046",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 2.5 per customer; base price 2, all drills the same price, 1 drill at 0.45x peak demand; one tribe for all outposts, overlap four, tribe sizes mega +-0%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 1,
+      "population": 9000,
+      "populationMinMax": [
+        3600,
+        5400
+      ],
+      "outpostsPerTribeMinMax": [
+        33,
+        33
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 26
+      },
+      "shelfMinMax": [
+        2250,
+        7380
+      ],
+      "drillPriceMinMax": [
+        2,
+        2
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 10125,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-047.zip",
+    "mapName": "T Sweep 047",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 100 customers per house, demand 0.7 per customer; base price 80, drill prices +-20%, 10 drills at 0.8x peak demand; 10 outposts per tribe, overlap four, tribe sizes steep +-37%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 10,
+      "population": 1420,
+      "populationMinMax": [
+        40,
+        510
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 29,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 11,
+        "2": 7,
+        "3": 11,
+        "4": 11
+      },
+      "shelfMinMax": [
+        80,
+        1020
+      ],
+      "drillPriceMinMax": [
+        66,
+        92
+      ],
+      "reservationPrice": 228.9,
+      "drillCapacity": 795,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-048.zip",
+    "mapName": "T Sweep 048",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 200 customers per house, demand 1.2 per customer; base price 118 (random), drill prices +-20%, 15 drills at 3.0x peak demand; 4 outposts per tribe, overlap standard, tribe sizes steep +-0%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 15,
+      "population": 3220,
+      "populationMinMax": [
+        100,
+        930
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        20,
+        670
+      ],
+      "drillPriceMinMax": [
+        95,
+        136
+      ],
+      "reservationPrice": 358.8,
+      "drillCapacity": 11591,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-049.zip",
+    "mapName": "T Sweep 049",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 100 customers per house, demand 1.66 per customer; base price 80, all drills the same price, 7 drills at 3.0x peak demand; one tribe for all outposts, overlap none, tribe sizes mega +-0%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 1,
+      "drills": 7,
+      "population": 2500,
+      "populationMinMax": [
+        2500,
+        2500
+      ],
+      "outpostsPerTribeMinMax": [
+        40,
+        40
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        270,
+        2220
+      ],
+      "drillPriceMinMax": [
+        80,
+        80
+      ],
+      "reservationPrice": 240.0,
+      "drillCapacity": 12453,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-050.zip",
+    "mapName": "T Sweep 050",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 200 customers per house, demand 1.2 per customer; base price 300, random drill prices 488-488, 1 drill at 1.13x peak demand; 6 outposts per tribe, overlap standard, tribe sizes mega +-0%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 8,
+      "drills": 1,
+      "population": 1990,
+      "populationMinMax": [
+        170,
+        800
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 7,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 33,
+        "2": 7
+      },
+      "shelfMinMax": [
+        20,
+        250
+      ],
+      "drillPriceMinMax": [
+        488,
+        488
+      ],
+      "reservationPrice": 1464.0,
+      "drillCapacity": 2698,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-051.zip",
+    "mapName": "T Sweep 051",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 500 customers per house, demand 0.7 per customer; base price 3 (random), drill price ladder 1-1, 1 drill at 1.13x peak demand; one tribe for all outposts, overlap heavy, tribe sizes even +-37%; shelves 2.0x +-80%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 1,
+      "population": 7940,
+      "populationMinMax": [
+        3580,
+        4360
+      ],
+      "outpostsPerTribeMinMax": [
+        37,
+        38
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 35,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 35
+      },
+      "shelfMinMax": [
+        2250,
+        15180
+      ],
+      "drillPriceMinMax": [
+        1,
+        1
+      ],
+      "reservationPrice": 3.0,
+      "drillCapacity": 6281,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-052.zip",
+    "mapName": "T Sweep 052",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 500 customers per house, demand 1.2 per customer; base price 27 (random), all drills the same price, 3 drills at 3.0x peak demand; 6 outposts per tribe, overlap none, tribe sizes even +-70%; shelves 0.5x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 3,
+      "population": 7240,
+      "populationMinMax": [
+        460,
+        1570
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        130,
+        1080
+      ],
+      "drillPriceMinMax": [
+        27,
+        27
+      ],
+      "reservationPrice": 81.0,
+      "drillCapacity": 26064,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-053.zip",
+    "mapName": "T Sweep 053",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 500 customers per house, demand 0.7 per customer; base price 80, random drill prices 70-219, 7 drills at 0.45x peak demand; 6 outposts per tribe, overlap heavy, tribe sizes even +-37%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 7,
+      "population": 18400,
+      "populationMinMax": [
+        1030,
+        2010
+      ],
+      "outpostsPerTribeMinMax": [
+        6,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 32,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 8,
+        "2": 26,
+        "3": 6
+      },
+      "shelfMinMax": [
+        160,
+        1720
+      ],
+      "drillPriceMinMax": [
+        70,
+        219
+      ],
+      "reservationPrice": 380.1,
+      "drillCapacity": 5796,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-054.zip",
+    "mapName": "T Sweep 054",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 335 customers per house, demand 4.0 per customer; base price 22, one cheap giant drill, 3 drills at 1.13x peak demand; one tribe for all outposts, overlap heavy, tribe sizes even +-70%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 3,
+      "population": 7280,
+      "populationMinMax": [
+        3500,
+        3780
+      ],
+      "outpostsPerTribeMinMax": [
+        33,
+        33
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 26
+      },
+      "shelfMinMax": [
+        880,
+        940
+      ],
+      "drillPriceMinMax": [
+        14,
+        26
+      ],
+      "reservationPrice": 65.0,
+      "drillCapacity": 32906,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-055.zip",
+    "mapName": "T Sweep 055",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 500 customers per house, demand 4.0 per customer; base price 80, drill prices +-20%, 15 drills at 0.8x peak demand; 2 outposts per tribe, overlap five, tribe sizes even +-0%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 70,
+      "drills": 15,
+      "population": 7700,
+      "populationMinMax": [
+        110,
+        110
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 7,
+      "multiTribeOutposts": 39,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 1,
+        "2": 7,
+        "3": 14,
+        "4": 7,
+        "5": 11
+      },
+      "shelfMinMax": [
+        20,
+        50
+      ],
+      "drillPriceMinMax": [
+        64,
+        93
+      ],
+      "reservationPrice": 233.0,
+      "drillCapacity": 24639,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-056.zip",
+    "mapName": "T Sweep 056",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 100 customers per house, demand 1.66 per customer; base price 80, all drills the same price, 10 drills at 1.6x peak demand; 6 outposts per tribe, overlap none, tribe sizes even +-70%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 10,
+      "population": 1650,
+      "populationMinMax": [
+        80,
+        380
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        270,
+        2200
+      ],
+      "drillPriceMinMax": [
+        80,
+        80
+      ],
+      "reservationPrice": 240.0,
+      "drillCapacity": 4380,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-057.zip",
+    "mapName": "T Sweep 057",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 335 customers per house, demand 1.66 per customer; base price 300, random drill prices 67-788, 10 drills at 1.6x peak demand; 1.3 outposts per tribe, overlap five, tribe sizes even +-70%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 92,
+      "drills": 10,
+      "population": 5430,
+      "populationMinMax": [
+        20,
+        100
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 64,
+      "multiTribeOutposts": 33,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 7,
+        "2": 10,
+        "3": 9,
+        "4": 4,
+        "5": 10
+      },
+      "shelfMinMax": [
+        50,
+        570
+      ],
+      "drillPriceMinMax": [
+        67,
+        788
+      ],
+      "reservationPrice": 1025.7,
+      "drillCapacity": 14420,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-058.zip",
+    "mapName": "T Sweep 058",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 100 customers per house, demand 1.2 per customer; base price 80, drill prices +-45%, 10 drills at 1.6x peak demand; 4 outposts per tribe, overlap none, tribe sizes steep +-37%; shelves 0.25x +-0%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 10,
+      "population": 1380,
+      "populationMinMax": [
+        40,
+        490
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        20,
+        120
+      ],
+      "drillPriceMinMax": [
+        57,
+        112
+      ],
+      "reservationPrice": 258.0,
+      "drillCapacity": 2649,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-059.zip",
+    "mapName": "T Sweep 059",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 1.2 per customer; base price 28 (random), random drill prices 6-73, 10 drills at 0.45x peak demand; 4 outposts per tribe, overlap five, tribe sizes mega +-70%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 34,
+      "drills": 10,
+      "population": 10030,
+      "populationMinMax": [
+        90,
+        3950
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 35,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 6,
+        "3": 8,
+        "4": 11,
+        "5": 10
+      },
+      "shelfMinMax": [
+        130,
+        9780
+      ],
+      "drillPriceMinMax": [
+        6,
+        73
+      ],
+      "reservationPrice": 108.9,
+      "drillCapacity": 5420,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-060.zip",
+    "mapName": "T Sweep 060",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 500 customers per house, demand 1.2 per customer; base price 2, drill prices +-20%, 7 drills at 3.0x peak demand; 2 outposts per tribe, overlap shared, tribe sizes even +-70%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 28,
+      "drills": 7,
+      "population": 8150,
+      "populationMinMax": [
+        140,
+        480
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 1,
+      "multiTribeOutposts": 15,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 25,
+        "2": 15
+      },
+      "shelfMinMax": [
+        110,
+        640
+      ],
+      "drillPriceMinMax": [
+        2,
+        2
+      ],
+      "reservationPrice": 6.0,
+      "drillCapacity": 29340,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-061.zip",
+    "mapName": "T Sweep 061",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 100 customers per house, demand 1.66 per customer; base price 22, all drills the same price, 10 drills at 0.8x peak demand; 1.3 outposts per tribe, overlap heavy, tribe sizes even +-37%; shelves 1.0x +-0%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 57,
+      "drills": 10,
+      "population": 4080,
+      "populationMinMax": [
+        40,
+        100
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 40,
+      "multiTribeOutposts": 25,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 15,
+        "2": 16,
+        "3": 9
+      },
+      "shelfMinMax": [
+        40,
+        100
+      ],
+      "drillPriceMinMax": [
+        22,
+        22
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 5420,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-062.zip",
+    "mapName": "T Sweep 062",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 335 customers per house, demand 4.0 per customer; base price 2, drill prices +-45%, 1 drill at 1.13x peak demand; 4 outposts per tribe, overlap five, tribe sizes mega +-0%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 33,
+      "drills": 1,
+      "population": 13360,
+      "populationMinMax": [
+        250,
+        5360
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 35,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 6,
+        "3": 7,
+        "4": 15,
+        "5": 7
+      },
+      "shelfMinMax": [
+        60,
+        8790
+      ],
+      "drillPriceMinMax": [
+        3,
+        3
+      ],
+      "reservationPrice": 9.0,
+      "drillCapacity": 60387,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-063.zip",
+    "mapName": "T Sweep 063",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 900 customers per house, demand 4.0 per customer; base price 80, drill price ladder 28-28, 1 drill at 0.45x peak demand; 1.3 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 32,
+      "drills": 1,
+      "population": 32640,
+      "populationMinMax": [
+        390,
+        1910
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 22,
+      "multiTribeOutposts": 2,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 38,
+        "2": 2
+      },
+      "shelfMinMax": [
+        80,
+        550
+      ],
+      "drillPriceMinMax": [
+        28,
+        28
+      ],
+      "reservationPrice": 84.0,
+      "drillCapacity": 58752,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-064.zip",
+    "mapName": "T Sweep 064",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 900 customers per house, demand 2.5 per customer; base price 368 (random), drill price ladder 129-994, 7 drills at 3.0x peak demand; one tribe for all outposts, overlap four, tribe sizes even +-0%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 7,
+      "population": 11700,
+      "populationMinMax": [
+        5850,
+        5850
+      ],
+      "outpostsPerTribeMinMax": [
+        30,
+        30
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 20,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 20,
+        "2": 20
+      },
+      "shelfMinMax": [
+        13370,
+        33810
+      ],
+      "drillPriceMinMax": [
+        129,
+        994
+      ],
+      "reservationPrice": 1339.7,
+      "drillCapacity": 87752,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-065.zip",
+    "mapName": "T Sweep 065",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 200 customers per house, demand 4.0 per customer; base price 6, drill price ladder 2-16, 10 drills at 0.8x peak demand; 4 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 10,
+      "population": 2860,
+      "populationMinMax": [
+        70,
+        360
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 7,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 33,
+        "2": 7
+      },
+      "shelfMinMax": [
+        90,
+        1000
+      ],
+      "drillPriceMinMax": [
+        2,
+        16
+      ],
+      "reservationPrice": 21.3,
+      "drillCapacity": 9152,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-066.zip",
+    "mapName": "T Sweep 066",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 335 customers per house, demand 1.2 per customer; base price 367 (random), all drills the same price, 7 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap shared, tribe sizes mega +-37%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 44,
+      "drills": 7,
+      "population": 4810,
+      "populationMinMax": [
+        40,
+        2110
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 31,
+      "multiTribeOutposts": 17,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 23,
+        "2": 17
+      },
+      "shelfMinMax": [
+        20,
+        720
+      ],
+      "drillPriceMinMax": [
+        367,
+        367
+      ],
+      "reservationPrice": 1101.0,
+      "drillCapacity": 6524,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-067.zip",
+    "mapName": "T Sweep 067",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 0.7 per customer; base price 300, all drills the same price, 10 drills at 3.0x peak demand; 4 outposts per tribe, overlap shared, tribe sizes even +-0%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 10,
+      "population": 4060,
+      "populationMinMax": [
+        290,
+        290
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 14,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 26,
+        "2": 14
+      },
+      "shelfMinMax": [
+        40,
+        100
+      ],
+      "drillPriceMinMax": [
+        300,
+        300
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 8530,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-068.zip",
+    "mapName": "T Sweep 068",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 335 customers per house, demand 1.2 per customer; base price 6, drill prices +-45%, 15 drills at 1.13x peak demand; 6 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 8,
+      "drills": 15,
+      "population": 9610,
+      "populationMinMax": [
+        520,
+        1640
+      ],
+      "outpostsPerTribeMinMax": [
+        6,
+        7
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        580,
+        4210
+      ],
+      "drillPriceMinMax": [
+        4,
+        9
+      ],
+      "reservationPrice": 18.8,
+      "drillCapacity": 13031,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-069.zip",
+    "mapName": "T Sweep 069",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 100 customers per house, demand 1.66 per customer; base price 6, drill prices +-45%, 7 drills at 0.8x peak demand; one tribe for all outposts, overlap shared, tribe sizes even +-37%; shelves 2.0x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 1,
+      "drills": 7,
+      "population": 1260,
+      "populationMinMax": [
+        1260,
+        1260
+      ],
+      "outpostsPerTribeMinMax": [
+        40,
+        40
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        640,
+        4450
+      ],
+      "drillPriceMinMax": [
+        4,
+        8
+      ],
+      "reservationPrice": 18.9,
+      "drillCapacity": 1673,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-070.zip",
+    "mapName": "T Sweep 070",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 100 customers per house, demand 0.7 per customer; base price 80, all drills the same price, 10 drills at 3.0x peak demand; 2 outposts per tribe, overlap four, tribe sizes even +-37%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 38,
+      "drills": 10,
+      "population": 1050,
+      "populationMinMax": [
+        20,
+        40
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 1,
+      "multiTribeOutposts": 22,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 18,
+        "2": 12,
+        "3": 6,
+        "4": 4
+      },
+      "shelfMinMax": [
+        80,
+        160
+      ],
+      "drillPriceMinMax": [
+        80,
+        80
+      ],
+      "reservationPrice": 240.0,
+      "drillCapacity": 2200,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 2.99
+    }
+  },
+  {
+    "file": "sweep-071.zip",
+    "mapName": "T Sweep 071",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 500 customers per house, demand 0.7 per customer; base price 2, one cheap giant drill, 15 drills at 3.0x peak demand; one tribe for all outposts, overlap four, tribe sizes steep +-37%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 15,
+      "population": 13310,
+      "populationMinMax": [
+        5030,
+        8280
+      ],
+      "outpostsPerTribeMinMax": [
+        33,
+        33
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 26
+      },
+      "shelfMinMax": [
+        780,
+        2990
+      ],
+      "drillPriceMinMax": [
+        1,
+        4
+      ],
+      "reservationPrice": 8.4,
+      "drillCapacity": 27952,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-072.zip",
+    "mapName": "T Sweep 072",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 335 customers per house, demand 1.66 per customer; base price 22, drill price ladder 8-59, 3 drills at 1.13x peak demand; one tribe for all outposts, overlap heavy, tribe sizes mega +-0%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 2,
+      "drills": 3,
+      "population": 8370,
+      "populationMinMax": [
+        3350,
+        5020
+      ],
+      "outpostsPerTribeMinMax": [
+        34,
+        34
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 28,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 12,
+        "2": 28
+      },
+      "shelfMinMax": [
+        520,
+        1800
+      ],
+      "drillPriceMinMax": [
+        8,
+        59
+      ],
+      "reservationPrice": 88.0,
+      "drillCapacity": 15700,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-073.zip",
+    "mapName": "T Sweep 073",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 500 customers per house, demand 1.66 per customer; base price 300, one cheap giant drill, 3 drills at 0.8x peak demand; 2 outposts per tribe, overlap standard, tribe sizes even +-37%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 24,
+      "drills": 3,
+      "population": 8510,
+      "populationMinMax": [
+        220,
+        450
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        40,
+        340
+      ],
+      "drillPriceMinMax": [
+        195,
+        360
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 11301,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-074.zip",
+    "mapName": "T Sweep 074",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 900 customers per house, demand 2.5 per customer; base price 80, one cheap giant drill, 1 drill at 3.0x peak demand; 1.3 outposts per tribe, overlap five, tribe sizes even +-0%; shelves 4.0x +-80%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 108,
+      "drills": 1,
+      "population": 11880,
+      "populationMinMax": [
+        110,
+        110
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 77,
+      "multiTribeOutposts": 40,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "2": 9,
+        "3": 12,
+        "4": 8,
+        "5": 11
+      },
+      "shelfMinMax": [
+        100,
+        780
+      ],
+      "drillPriceMinMax": [
+        52,
+        52
+      ],
+      "reservationPrice": 156.0,
+      "drillCapacity": 89100,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-075.zip",
+    "mapName": "T Sweep 075",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 100 customers per house, demand 4.0 per customer; base price 300, all drills the same price, 3 drills at 1.6x peak demand; one tribe for all outposts, overlap standard, tribe sizes even +-70%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 1,
+      "drills": 3,
+      "population": 2650,
+      "populationMinMax": [
+        2650,
+        2650
+      ],
+      "outpostsPerTribeMinMax": [
+        40,
+        40
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        5970,
+        15200
+      ],
+      "drillPriceMinMax": [
+        300,
+        300
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 16959,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-076.zip",
+    "mapName": "T Sweep 076",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 335 customers per house, demand 4.0 per customer; base price 80, drill prices +-20%, 1 drill at 0.45x peak demand; 2 outposts per tribe, overlap none, tribe sizes even +-37%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 20,
+      "drills": 1,
+      "population": 7260,
+      "populationMinMax": [
+        230,
+        440
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        2
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        120,
+        220
+      ],
+      "drillPriceMinMax": [
+        73,
+        73
+      ],
+      "reservationPrice": 219.0,
+      "drillCapacity": 13068,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-077.zip",
+    "mapName": "T Sweep 077",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 100 customers per house, demand 1.66 per customer; base price 86 (random), drill prices +-20%, 3 drills at 1.6x peak demand; 4 outposts per tribe, overlap shared, tribe sizes even +-70%; shelves 0.25x +-80%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 3,
+      "population": 4170,
+      "populationMinMax": [
+        110,
+        460
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 15,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 25,
+        "2": 15
+      },
+      "shelfMinMax": [
+        20,
+        190
+      ],
+      "drillPriceMinMax": [
+        74,
+        86
+      ],
+      "reservationPrice": 243.0,
+      "drillCapacity": 11076,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-078.zip",
+    "mapName": "T Sweep 078",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 200 customers per house, demand 2.5 per customer; base price 80, drill price ladder 28-216, 15 drills at 0.8x peak demand; 1.3 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 39,
+      "drills": 15,
+      "population": 2540,
+      "populationMinMax": [
+        20,
+        100
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 27,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        120,
+        580
+      ],
+      "drillPriceMinMax": [
+        28,
+        216
+      ],
+      "reservationPrice": 282.0,
+      "drillCapacity": 5080,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-079.zip",
+    "mapName": "T Sweep 079",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 200 customers per house, demand 0.7 per customer; base price 2, drill prices +-45%, 7 drills at 0.45x peak demand; 6 outposts per tribe, overlap five, tribe sizes even +-37%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 23,
+      "drills": 7,
+      "population": 1920,
+      "populationMinMax": [
+        60,
+        120
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        9
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 38,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 2,
+        "2": 7,
+        "3": 12,
+        "4": 10,
+        "5": 9
+      },
+      "shelfMinMax": [
+        50,
+        150
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 6.9,
+      "drillCapacity": 606,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-080.zip",
+    "mapName": "T Sweep 080",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 900 customers per house, demand 2.5 per customer; base price 300, drill prices +-20%, 3 drills at 0.8x peak demand; 1.3 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 31,
+      "drills": 3,
+      "population": 22500,
+      "populationMinMax": [
+        220,
+        4800
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 22,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        110,
+        2400
+      ],
+      "drillPriceMinMax": [
+        250,
+        287
+      ],
+      "reservationPrice": 796.0,
+      "drillCapacity": 45000,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-081.zip",
+    "mapName": "T Sweep 081",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 1.2 per customer; base price 2, drill prices +-45%, 7 drills at 3.0x peak demand; 6 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 7,
+      "drills": 7,
+      "population": 4000,
+      "populationMinMax": [
+        250,
+        1430
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        500,
+        2860
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 6.4,
+      "drillCapacity": 14398,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-082.zip",
+    "mapName": "T Sweep 082",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 100 customers per house, demand 2.5 per customer; base price 300, drill prices +-20%, 1 drill at 0.8x peak demand; 10 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 5,
+      "drills": 1,
+      "population": 2760,
+      "populationMinMax": [
+        250,
+        850
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        50,
+        300
+      ],
+      "drillPriceMinMax": [
+        300,
+        300
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 5520,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-083.zip",
+    "mapName": "T Sweep 083",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 4.0 per customer; base price 22, drill prices +-20%, 15 drills at 0.8x peak demand; 10 outposts per tribe, overlap none, tribe sizes steep +-0%; shelves 0.5x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 4,
+      "drills": 15,
+      "population": 9010,
+      "populationMinMax": [
+        1180,
+        4100
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        10
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        590,
+        2050
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 63.0,
+      "drillCapacity": 28832,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-084.zip",
+    "mapName": "T Sweep 084",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 500 customers per house, demand 4.0 per customer; base price 22, random drill prices 10-65, 7 drills at 0.8x peak demand; 10 outposts per tribe, overlap shared, tribe sizes mega +-0%; shelves 0.5x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 5,
+      "drills": 7,
+      "population": 5000,
+      "populationMinMax": [
+        750,
+        2000
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 14,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 26,
+        "2": 14
+      },
+      "shelfMinMax": [
+        220,
+        1260
+      ],
+      "drillPriceMinMax": [
+        10,
+        65
+      ],
+      "reservationPrice": 105.4,
+      "drillCapacity": 16002,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-085.zip",
+    "mapName": "T Sweep 085",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 200 customers per house, demand 1.66 per customer; base price 6, one cheap giant drill, 1 drill at 0.8x peak demand; 2 outposts per tribe, overlap five, tribe sizes mega +-0%; shelves 2.0x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 66,
+      "drills": 1,
+      "population": 4200,
+      "populationMinMax": [
+        40,
+        1600
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 4,
+      "multiTribeOutposts": 35,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 9,
+        "3": 7,
+        "4": 7,
+        "5": 12
+      },
+      "shelfMinMax": [
+        20,
+        3880
+      ],
+      "drillPriceMinMax": [
+        4,
+        4
+      ],
+      "reservationPrice": 12.0,
+      "drillCapacity": 5578,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-086.zip",
+    "mapName": "T Sweep 086",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 1.2 per customer; base price 2, one cheap giant drill, 7 drills at 0.8x peak demand; 2 outposts per tribe, overlap standard, tribe sizes even +-70%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 25,
+      "drills": 7,
+      "population": 8610,
+      "populationMinMax": [
+        130,
+        600
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        2
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 10,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 30,
+        "2": 10
+      },
+      "shelfMinMax": [
+        190,
+        1430
+      ],
+      "drillPriceMinMax": [
+        1,
+        3
+      ],
+      "reservationPrice": 6.9,
+      "drillCapacity": 8268,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.8
+    }
+  },
+  {
+    "file": "sweep-087.zip",
+    "mapName": "T Sweep 087",
+    "group": "sweep",
+    "why": "16 houses x 2.5 outposts, 200 customers per house, demand 2.5 per customer; base price 80, drill prices +-20%, 3 drills at 1.13x peak demand; 6 outposts per tribe, overlap four, tribe sizes steep +-37%; shelves 2.0x +-0%.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 3,
+      "population": 2830,
+      "populationMinMax": [
+        60,
+        570
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 23,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 17,
+        "2": 11,
+        "3": 4,
+        "4": 8
+      },
+      "shelfMinMax": [
+        120,
+        1140
+      ],
+      "drillPriceMinMax": [
+        64,
+        95
+      ],
+      "reservationPrice": 223.0,
+      "drillCapacity": 7995,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-088.zip",
+    "mapName": "T Sweep 088",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 200 customers per house, demand 1.66 per customer; base price 22, all drills the same price, 10 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap four, tribe sizes mega +-0%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 70,
+      "drills": 10,
+      "population": 2420,
+      "populationMinMax": [
+        20,
+        1040
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 49,
+      "multiTribeOutposts": 26,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 9,
+        "3": 9,
+        "4": 8
+      },
+      "shelfMinMax": [
+        20,
+        790
+      ],
+      "drillPriceMinMax": [
+        22,
+        22
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 4540,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-089.zip",
+    "mapName": "T Sweep 089",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 900 customers per house, demand 4.0 per customer; base price 300, all drills the same price, 1 drill at 3.0x peak demand; 1.3 outposts per tribe, overlap heavy, tribe sizes mega +-0%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 61,
+      "drills": 1,
+      "population": 18000,
+      "populationMinMax": [
+        180,
+        7200
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 43,
+      "multiTribeOutposts": 28,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 12,
+        "2": 17,
+        "3": 11
+      },
+      "shelfMinMax": [
+        200,
+        19530
+      ],
+      "drillPriceMinMax": [
+        300,
+        300
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 216000,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-090.zip",
+    "mapName": "T Sweep 090",
+    "group": "sweep",
+    "why": "10 houses x 4 outposts, 900 customers per house, demand 1.2 per customer; base price 6, drill prices +-45%, 3 drills at 1.13x peak demand; one tribe for all outposts, overlap standard, tribe sizes steep +-0%; shelves 4.0x +-0%.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 5,
+      "demandPerCustomer": 1.2
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 1,
+      "drills": 3,
+      "population": 9000,
+      "populationMinMax": [
+        9000,
+        9000
+      ],
+      "outpostsPerTribeMinMax": [
+        40,
+        40
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        36000,
+        36000
+      ],
+      "drillPriceMinMax": [
+        5,
+        8
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 12205,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-091.zip",
+    "mapName": "T Sweep 091",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 200 customers per house, demand 0.7 per customer; base price 184 (random), random drill prices 38-868, 15 drills at 0.45x peak demand; one tribe for all outposts, overlap five, tribe sizes even +-70%; shelves 1.0x +-0%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 3,
+      "drills": 15,
+      "population": 8910,
+      "populationMinMax": [
+        1610,
+        4270
+      ],
+      "outpostsPerTribeMinMax": [
+        33,
+        34
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 34,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 6,
+        "2": 7,
+        "3": 27
+      },
+      "shelfMinMax": [
+        1610,
+        4270
+      ],
+      "drillPriceMinMax": [
+        38,
+        868
+      ],
+      "reservationPrice": 785.0,
+      "drillCapacity": 2805,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-092.zip",
+    "mapName": "T Sweep 092",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 500 customers per house, demand 4.0 per customer; base price 300, all drills the same price, 3 drills at 1.13x peak demand; 1.3 outposts per tribe, overlap five, tribe sizes even +-0%; shelves 1.0x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 105,
+      "drills": 3,
+      "population": 10500,
+      "populationMinMax": [
+        100,
+        100
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 75,
+      "multiTribeOutposts": 39,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 1,
+        "2": 10,
+        "3": 10,
+        "4": 10,
+        "5": 9
+      },
+      "shelfMinMax": [
+        40,
+        170
+      ],
+      "drillPriceMinMax": [
+        300,
+        300
+      ],
+      "reservationPrice": 900.0,
+      "drillCapacity": 47460,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-093.zip",
+    "mapName": "T Sweep 093",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 900 customers per house, demand 4.0 per customer; base price 6, drill prices +-45%, 1 drill at 1.6x peak demand; 4 outposts per tribe, overlap standard, tribe sizes mega +-37%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 4.0
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 1,
+      "population": 20930,
+      "populationMinMax": [
+        720,
+        7010
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        150,
+        5020
+      ],
+      "drillPriceMinMax": [
+        6,
+        6
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 133952,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "sweep-094.zip",
+    "mapName": "T Sweep 094",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 100 customers per house, demand 0.7 per customer; base price 6, all drills the same price, 1 drill at 3.0x peak demand; 1.3 outposts per tribe, overlap none, tribe sizes even +-37%; shelves 1.0x +-0%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 31,
+      "drills": 1,
+      "population": 3940,
+      "populationMinMax": [
+        80,
+        180
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 22,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        80,
+        180
+      ],
+      "drillPriceMinMax": [
+        6,
+        6
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 8274,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-095.zip",
+    "mapName": "T Sweep 095",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 335 customers per house, demand 0.7 per customer; base price 6, one cheap giant drill, 15 drills at 3.0x peak demand; 2 outposts per tribe, overlap four, tribe sizes steep +-70%; shelves 0.5x +-80%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 40,
+      "drills": 15,
+      "population": 6620,
+      "populationMinMax": [
+        20,
+        1490
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 24,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 16,
+        "2": 13,
+        "3": 5,
+        "4": 6
+      },
+      "shelfMinMax": [
+        20,
+        1330
+      ],
+      "drillPriceMinMax": [
+        4,
+        11
+      ],
+      "reservationPrice": 25.6,
+      "drillCapacity": 13905,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-096.zip",
+    "mapName": "T Sweep 096",
+    "group": "sweep",
+    "why": "25 houses x 1.6 outposts, 200 customers per house, demand 2.5 per customer; base price 3 (random), drill prices +-45%, 3 drills at 0.45x peak demand; 1.3 outposts per tribe, overlap five, tribe sizes steep +-0%; shelves 1.0x +-0%.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 99,
+      "drills": 3,
+      "population": 4980,
+      "populationMinMax": [
+        10,
+        780
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 70,
+      "multiTribeOutposts": 36,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 4,
+        "2": 10,
+        "3": 8,
+        "4": 9,
+        "5": 9
+      },
+      "shelfMinMax": [
+        20,
+        780
+      ],
+      "drillPriceMinMax": [
+        2,
+        4
+      ],
+      "reservationPrice": 8.0,
+      "drillCapacity": 5602,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-097.zip",
+    "mapName": "T Sweep 097",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 335 customers per house, demand 2.5 per customer; base price 6, drill prices +-20%, 1 drill at 0.45x peak demand; 10 outposts per tribe, overlap standard, tribe sizes mega +-37%; shelves 0.25x +-45%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 1,
+      "demandPerCustomer": 2.5
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 4,
+      "drills": 1,
+      "population": 11390,
+      "populationMinMax": [
+        2050,
+        3490
+      ],
+      "outpostsPerTribeMinMax": [
+        10,
+        11
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 3,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 37,
+        "2": 3
+      },
+      "shelfMinMax": [
+        310,
+        1160
+      ],
+      "drillPriceMinMax": [
+        6,
+        6
+      ],
+      "reservationPrice": 18.0,
+      "drillCapacity": 12814,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "sweep-098.zip",
+    "mapName": "T Sweep 098",
+    "group": "sweep",
+    "why": "13 houses x 3.07692 outposts, 900 customers per house, demand 0.7 per customer; base price 2, one cheap giant drill, 1 drill at 1.13x peak demand; 2 outposts per tribe, overlap five, tribe sizes even +-37%; shelves 4.0x +-45%.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 4,
+      "demandPerCustomer": 0.7
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 76,
+      "drills": 1,
+      "population": 11230,
+      "populationMinMax": [
+        100,
+        210
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        3
+      ],
+      "singleOutpostTribes": 14,
+      "multiTribeOutposts": 39,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 1,
+        "2": 4,
+        "3": 11,
+        "4": 11,
+        "5": 13
+      },
+      "shelfMinMax": [
+        330,
+        1170
+      ],
+      "drillPriceMinMax": [
+        1,
+        1
+      ],
+      "reservationPrice": 3.0,
+      "drillCapacity": 8883,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "sweep-099.zip",
+    "mapName": "T Sweep 099",
+    "group": "sweep",
+    "why": "20 houses x 2 outposts, 335 customers per house, demand 1.66 per customer; base price 2, random drill prices 1-10, 15 drills at 3.0x peak demand; 10 outposts per tribe, overlap four, tribe sizes even +-0%; shelves 1.0x +-45%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 8,
+      "drills": 15,
+      "population": 6720,
+      "populationMinMax": [
+        840,
+        840
+      ],
+      "outpostsPerTribeMinMax": [
+        9,
+        10
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 17,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 23,
+        "2": 6,
+        "3": 4,
+        "4": 7
+      },
+      "shelfMinMax": [
+        490,
+        1210
+      ],
+      "drillPriceMinMax": [
+        1,
+        10
+      ],
+      "reservationPrice": 11.2,
+      "drillCapacity": 33465,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "sweep-100.zip",
+    "mapName": "T Sweep 100",
+    "group": "sweep",
+    "why": "40 houses x 1 outposts, 200 customers per house, demand 1.66 per customer; base price 80, drill price ladder 28-216, 15 drills at 0.45x peak demand; 2 outposts per tribe, overlap shared, tribe sizes steep +-0%; shelves 2.0x +-45%.",
+    "suggestedGame": {
+      "houses": 40,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 30,
+      "drills": 15,
+      "population": 7990,
+      "populationMinMax": [
+        80,
+        1720
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        2
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 20,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 20,
+        "2": 20
+      },
+      "shelfMinMax": [
+        110,
+        4930
+      ],
+      "drillPriceMinMax": [
+        28,
+        216
+      ],
+      "reservationPrice": 282.0,
+      "drillCapacity": 5968,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  }
+]

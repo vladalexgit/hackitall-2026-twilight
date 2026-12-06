@@ -1,0 +1,371 @@
+{
+ "params": {
+  "bot": "hive",
+  "role": "blocker",
+  "cheap_grab": 0.0622,
+  "block_spend": 0.8527,
+  "block_top": 3,
+  "prime_shade": 0.8766,
+  "worth_cap": 0.6016,
+  "stretch_reserve": 0.0741,
+  "reserve_ticks": 0.6528,
+  "late_share": 0.7067
+ },
+ "history": [
+  {
+   "generation": 1,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.5350023672987476,
+    "top3": 0.3333333333333333,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.1875,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.7463717189949335,
+    "top3": 0.4166666666666667,
+    "first": 0.2916666666666667,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "elite": 1.550795217035469
+  },
+  {
+   "generation": 2,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.2758246155944455,
+    "top3": 0.3125,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.2916666666666667,
+    "outposts": 1.8541666666666667
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.5067721723633385,
+    "top3": 0.3333333333333333,
+    "first": 0.125,
+    "bottom_half": 0.041666666666666664,
+    "outposts": 2.0
+   },
+   "elite": 1.4626292157204834
+  },
+  {
+   "generation": 3,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.371881340160136,
+    "top3": 0.3541666666666667,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.14583333333333334,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4124337776708635,
+    "top3": 0.375,
+    "first": 0.20833333333333334,
+    "bottom_half": 0.14583333333333334,
+    "outposts": 1.9791666666666667
+   },
+   "elite": 1.3875877984538234
+  },
+  {
+   "generation": 4,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.3827051597896958,
+    "top3": 0.4791666666666667,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.519988992763308,
+    "top3": 0.4791666666666667,
+    "first": 0.125,
+    "bottom_half": 0.0625,
+    "outposts": 1.9791666666666667
+   },
+   "elite": 1.473988887779045
+  },
+  {
+   "generation": 5,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.234876993264604,
+    "top3": 0.25,
+    "first": 0.08333333333333333,
+    "bottom_half": 0.16666666666666666,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.355748115997364,
+    "top3": 0.4166666666666667,
+    "first": 0.125,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "elite": 1.350426257318158
+  },
+  {
+   "generation": 6,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.2503211664593132,
+    "top3": 0.3333333333333333,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.1875,
+    "outposts": 1.9791666666666667
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.3972690045335627,
+    "top3": 0.25,
+    "first": 0.125,
+    "bottom_half": 0.16666666666666666,
+    "outposts": 2.0
+   },
+   "elite": 1.3689158688146397
+  },
+  {
+   "generation": 7,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.3232509579254532,
+    "top3": 0.3333333333333333,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.1875,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4455967271708812,
+    "top3": 0.3333333333333333,
+    "first": 0.08333333333333333,
+    "bottom_half": 0.08333333333333333,
+    "outposts": 2.0
+   },
+   "elite": 1.3828086508856783
+  },
+  {
+   "generation": 8,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.3065981336461696,
+    "top3": 0.20833333333333334,
+    "first": 0.08333333333333333,
+    "bottom_half": 0.14583333333333334,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.5919154274834144,
+    "top3": 0.375,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.20833333333333334,
+    "outposts": 2.0
+   },
+   "elite": 1.4591002478128277
+  },
+  {
+   "generation": 9,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.405333429370142,
+    "top3": 0.375,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.125,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4518596912933786,
+    "top3": 0.4166666666666667,
+    "first": 0.1875,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "elite": 1.4177993288622601
+  },
+  {
+   "generation": 10,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.3239575770675653,
+    "top3": 0.3541666666666667,
+    "first": 0.10416666666666667,
+    "bottom_half": 0.16666666666666666,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4621211396550136,
+    "top3": 0.5208333333333334,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "elite": 1.4124830796827377
+  },
+  {
+   "generation": 11,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4521530386781294,
+    "top3": 0.4166666666666667,
+    "first": 0.16666666666666666,
+    "bottom_half": 0.14583333333333334,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.507629095992136,
+    "top3": 0.4791666666666667,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.08333333333333333,
+    "outposts": 2.0
+   },
+   "elite": 1.5019769931306772
+  },
+  {
+   "generation": 12,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.50697168308342,
+    "top3": 0.4166666666666667,
+    "first": 0.125,
+    "bottom_half": 0.10416666666666667,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.5341269680831775,
+    "top3": 0.3958333333333333,
+    "first": 0.08333333333333333,
+    "bottom_half": 0.0625,
+    "outposts": 2.0
+   },
+   "elite": 1.5205406763263842
+  },
+  {
+   "generation": 13,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.298166829219956,
+    "top3": 0.4166666666666667,
+    "first": 0.1875,
+    "bottom_half": 0.1875,
+    "outposts": 1.9791666666666667
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4100162734192507,
+    "top3": 0.4583333333333333,
+    "first": 0.16666666666666666,
+    "bottom_half": 0.16666666666666666,
+    "outposts": 2.0
+   },
+   "elite": 1.3986297227955717
+  },
+  {
+   "generation": 14,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.360573510154885,
+    "top3": 0.375,
+    "first": 0.14583333333333334,
+    "bottom_half": 0.125,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.461032477009989,
+    "top3": 0.4791666666666667,
+    "first": 0.2708333333333333,
+    "bottom_half": 0.08333333333333333,
+    "outposts": 2.0
+   },
+   "elite": 1.4348042055821164
+  },
+  {
+   "generation": 15,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.4692029079802775,
+    "top3": 0.375,
+    "first": 0.125,
+    "bottom_half": 0.125,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.632803843875638,
+    "top3": 0.4375,
+    "first": 0.125,
+    "bottom_half": 0.125,
+    "outposts": 2.0
+   },
+   "elite": 1.525197069707182
+  },
+  {
+   "generation": 16,
+   "centre": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.2339363591531833,
+    "top3": 0.2916666666666667,
+    "first": 0.041666666666666664,
+    "bottom_half": 0.14583333333333334,
+    "outposts": 2.0
+   },
+   "best": {
+    "games": 48,
+    "failed": 0,
+    "score": 1.412520507812008,
+    "top3": 0.3125,
+    "first": 0.125,
+    "bottom_half": 0.16666666666666666,
+    "outposts": 2.0
+   },
+   "elite": 1.3666083044678032
+  }
+ ],
+ "space": "auction",
+ "games": 48,
+ "population": 20
+}

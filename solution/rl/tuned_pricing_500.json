@@ -1,0 +1,7 @@
+{
+ "price_bias": 0.8659,
+ "discount_floor": 0.3896,
+ "rating_goal": 0.0047,
+ "discount_step": 0.0429,
+ "endgame_fraction": 0.0746
+}

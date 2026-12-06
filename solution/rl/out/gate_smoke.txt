@@ -1,0 +1,8 @@
+ckpt/wide1_best.pt with settings 'today', 48 games (score over the field's average)
+  all games        bot-hive 1.403   network trading 1.060   difference -0.343 +- 0.135   network ahead in 12 of 48
+  field seen       bot-hive 1.517   network trading 1.060   difference -0.457 +- 0.241   network ahead in 6 of 25
+  field tough      bot-hive 1.304   network trading 1.034   difference -0.270 +- 0.152   network ahead in 4 of 15
+  field soft       bot-hive 1.235   network trading 1.108   difference -0.127 +- 0.080   network ahead in 2 of 8
+  paid under 60%   bot-hive 0.977   network trading 1.075   difference +0.098 +- 0.130   network ahead in 4 of 9
+  paid 60-85%      bot-hive 1.841   network trading 1.004   difference -0.838 +- 0.451   network ahead in 2 of 12
+  paid over 85%    bot-hive 1.351   network trading 1.080   difference -0.271 +- 0.107   network ahead in 6 of 27

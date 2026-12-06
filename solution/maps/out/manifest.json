@@ -1,0 +1,2027 @@
+[
+  {
+    "file": "baseline-8x3.zip",
+    "mapName": "T Baseline 24",
+    "group": "baseline",
+    "why": "Same recipe as the Default map (8 houses x 3 outposts). Control case.",
+    "suggestedGame": {
+      "houses": 8,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 24,
+      "tribes": 7,
+      "drills": 7,
+      "population": 2660,
+      "populationMinMax": [
+        260,
+        510
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 3,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 21,
+        "2": 3
+      },
+      "shelfMinMax": [
+        260,
+        510
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 66.9,
+      "drillCapacity": 4990,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-20x2.zip",
+    "mapName": "T Forty A",
+    "group": "forty",
+    "why": "40 outposts as 20 houses x 2 - the most likely shape of a 40-outpost competition map.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6260,
+      "populationMinMax": [
+        350,
+        760
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        350,
+        760
+      ],
+      "drillPriceMinMax": [
+        18,
+        24
+      ],
+      "reservationPrice": 62.6,
+      "drillCapacity": 11742,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-13x3.zip",
+    "mapName": "T Forty B",
+    "group": "forty",
+    "why": "40 outposts as 13 houses x 3 (39 + 1): more population per outpost than Forty A.",
+    "suggestedGame": {
+      "houses": 13,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 4190,
+      "populationMinMax": [
+        230,
+        480
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 6,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 34,
+        "2": 6
+      },
+      "shelfMinMax": [
+        230,
+        480
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 66.9,
+      "drillCapacity": 7860,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-8.zip",
+    "mapName": "T Forty C",
+    "group": "forty",
+    "why": "40 outposts but sized for only 8 houses: most outposts stay unowned, many tribes end up uncontested.",
+    "suggestedGame": {
+      "houses": 8,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 2870,
+      "populationMinMax": [
+        170,
+        300
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        170,
+        300
+      ],
+      "drillPriceMinMax": [
+        22,
+        25
+      ],
+      "reservationPrice": 71.1,
+      "drillCapacity": 5383,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "supply-starved.zip",
+    "mapName": "T Dry Wells",
+    "group": "edge",
+    "why": "Drill capacity is 45% of peak demand: contracts queue, offered price decides who gets spice.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6490,
+      "populationMinMax": [
+        360,
+        760
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 6,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 34,
+        "2": 6
+      },
+      "shelfMinMax": [
+        360,
+        760
+      ],
+      "drillPriceMinMax": [
+        20,
+        26
+      ],
+      "reservationPrice": 67.3,
+      "drillCapacity": 4849,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.45
+    }
+  },
+  {
+    "file": "supply-flood.zip",
+    "mapName": "T Open Taps",
+    "group": "edge",
+    "why": "Drill capacity is 3x demand: supply is never the constraint, only pricing and ratings matter.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 7370,
+      "populationMinMax": [
+        380,
+        760
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        380,
+        760
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 69.0,
+      "drillCapacity": 36702,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 3.0
+    }
+  },
+  {
+    "file": "one-drill.zip",
+    "mapName": "T Single Source",
+    "group": "edge",
+    "why": "One drill supplies everyone: a single shared queue.",
+    "suggestedGame": {
+      "houses": 12,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 24,
+      "tribes": 7,
+      "drills": 1,
+      "population": 3540,
+      "populationMinMax": [
+        370,
+        710
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 3,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 21,
+        "2": 3
+      },
+      "shelfMinMax": [
+        370,
+        710
+      ],
+      "drillPriceMinMax": [
+        19,
+        19
+      ],
+      "reservationPrice": 57.0,
+      "drillCapacity": 5289,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.9
+    }
+  },
+  {
+    "file": "price-ladder.zip",
+    "mapName": "T Price Ladder",
+    "group": "edge",
+    "why": "Drills from 8 to 60: the cheap ones are tiny, the reservation price (3 x average) is high.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6770,
+      "populationMinMax": [
+        360,
+        750
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 6,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 34,
+        "2": 6
+      },
+      "shelfMinMax": [
+        360,
+        750
+      ],
+      "drillPriceMinMax": [
+        8,
+        60
+      ],
+      "reservationPrice": 88.3,
+      "drillCapacity": 12700,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "cheap-giant.zip",
+    "mapName": "T Cheap Giant",
+    "group": "edge",
+    "why": "One huge cheap drill and several small expensive ones: everyone wants the same capacity.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 5,
+      "population": 7460,
+      "populationMinMax": [
+        430,
+        680
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        430,
+        680
+      ],
+      "drillPriceMinMax": [
+        15,
+        30
+      ],
+      "reservationPrice": 75.6,
+      "drillCapacity": 11146,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.9
+    }
+  },
+  {
+    "file": "monopolies.zip",
+    "mapName": "T Lonely Wells",
+    "group": "edge",
+    "why": "About 1.3 outposts per tribe: many tribes have a single outpost, so no price competition at all.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 31,
+      "drills": 7,
+      "population": 6570,
+      "populationMinMax": [
+        140,
+        300
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        2
+      ],
+      "singleOutpostTribes": 22,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        140,
+        300
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 69.0,
+      "drillCapacity": 12325,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "crowded.zip",
+    "mapName": "T Bazaar",
+    "group": "edge",
+    "why": "Ten outposts per tribe: every tribe is a brawl, rating share is everything.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 5,
+      "drills": 7,
+      "population": 6050,
+      "populationMinMax": [
+        920,
+        1480
+      ],
+      "outpostsPerTribeMinMax": [
+        9,
+        10
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 6,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 34,
+        "2": 6
+      },
+      "shelfMinMax": [
+        920,
+        1480
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 64.3,
+      "drillCapacity": 11349,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "overlap-heavy.zip",
+    "mapName": "T Crossroads",
+    "group": "edge",
+    "why": "Most outposts serve 2-3 tribes: one shelf split across tribes, rivals differ per tribe.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 21,
+      "drills": 7,
+      "population": 6440,
+      "populationMinMax": [
+        210,
+        430
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 34,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 6,
+        "2": 23,
+        "3": 11
+      },
+      "shelfMinMax": [
+        210,
+        430
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 66.9,
+      "drillCapacity": 12081,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "one-tribe.zip",
+    "mapName": "T One Oasis",
+    "group": "edge",
+    "why": "A single tribe served by every outpost: pure rating share, one average price.",
+    "suggestedGame": {
+      "houses": 10,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 20,
+      "tribes": 1,
+      "drills": 7,
+      "population": 2200,
+      "populationMinMax": [
+        2200,
+        2200
+      ],
+      "outpostsPerTribeMinMax": [
+        20,
+        20
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 20
+      },
+      "shelfMinMax": [
+        2200,
+        2200
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 67.3,
+      "drillCapacity": 4126,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "mega-tribe.zip",
+    "mapName": "T The Capital",
+    "group": "edge",
+    "why": "One tribe holds about 40% of all customers; the rest are small.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6830,
+      "populationMinMax": [
+        240,
+        3240
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        240,
+        3240
+      ],
+      "drillPriceMinMax": [
+        18,
+        25
+      ],
+      "reservationPrice": 67.3,
+      "drillCapacity": 12812,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "steep.zip",
+    "mapName": "T Rich and Poor",
+    "group": "edge",
+    "why": "Tribe sizes fall off steeply: a few rich prizes, many poor outposts barely worth owning.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6360,
+      "populationMinMax": [
+        160,
+        1370
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        160,
+        1370
+      ],
+      "drillPriceMinMax": [
+        18,
+        25
+      ],
+      "reservationPrice": 65.6,
+      "drillCapacity": 11930,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "tiny-shelves.zip",
+    "mapName": "T Thin Shelves",
+    "group": "edge",
+    "why": "Shelves hold about a quarter of the usual: stockouts are the default, small frequent orders.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 11,
+      "drills": 7,
+      "population": 6630,
+      "populationMinMax": [
+        400,
+        790
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 5,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 35,
+        "2": 5
+      },
+      "shelfMinMax": [
+        100,
+        200
+      ],
+      "drillPriceMinMax": [
+        19,
+        25
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 12436,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "huge-shelves.zip",
+    "mapName": "T Deep Vaults",
+    "group": "edge",
+    "why": "Shelves 4x the usual: stock never overflows, inventory is a big part of net worth.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 11,
+      "drills": 7,
+      "population": 6660,
+      "populationMinMax": [
+        450,
+        810
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 4,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 36,
+        "2": 4
+      },
+      "shelfMinMax": [
+        1800,
+        3240
+      ],
+      "drillPriceMinMax": [
+        19,
+        24
+      ],
+      "reservationPrice": 63.4,
+      "drillCapacity": 12494,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "mixed-shelves.zip",
+    "mapName": "T Odd Lots",
+    "group": "edge",
+    "why": "Shelf sizes vary +-80% between outposts, unrelated to tribe size.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6860,
+      "populationMinMax": [
+        380,
+        760
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        150,
+        1210
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 62.6,
+      "drillCapacity": 12867,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "scarce-outposts.zip",
+    "mapName": "T Too Few",
+    "group": "edge",
+    "why": "12 outposts for 20 houses: some houses must end with none (DNQ pressure in the auction).",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 12,
+      "tribes": 4,
+      "drills": 7,
+      "population": 7450,
+      "populationMinMax": [
+        1440,
+        2140
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 3,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 9,
+        "2": 3
+      },
+      "shelfMinMax": [
+        1440,
+        2140
+      ],
+      "drillPriceMinMax": [
+        20,
+        26
+      ],
+      "reservationPrice": 66.9,
+      "drillCapacity": 13974,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "tiny.zip",
+    "mapName": "T Hamlet",
+    "group": "edge",
+    "why": "6 outposts, 2 tribes, 2 drills: the smallest sensible world.",
+    "suggestedGame": {
+      "houses": 3,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 6,
+      "tribes": 2,
+      "drills": 2,
+      "population": 1240,
+      "populationMinMax": [
+        570,
+        670
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 1,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 5,
+        "2": 1
+      },
+      "shelfMinMax": [
+        570,
+        670
+      ],
+      "drillPriceMinMax": [
+        20,
+        21
+      ],
+      "reservationPrice": 61.5,
+      "drillCapacity": 2326,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "huge.zip",
+    "mapName": "T The Expanse",
+    "group": "edge",
+    "why": "90 outposts for 30 houses: long auction, many tribes, tests speed and bookkeeping.",
+    "suggestedGame": {
+      "houses": 30,
+      "auctionMaxStoresPerTeam": 3,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 90,
+      "tribes": 26,
+      "drills": 7,
+      "population": 9620,
+      "populationMinMax": [
+        240,
+        510
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 14,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 76,
+        "2": 14
+      },
+      "shelfMinMax": [
+        240,
+        510
+      ],
+      "drillPriceMinMax": [
+        18,
+        22
+      ],
+      "reservationPrice": 60.4,
+      "drillCapacity": 18045,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "round-1-open-basin.zip",
+    "mapName": "T Round 1 - Open Basin",
+    "group": "round",
+    "why": "Fair opener: the standard recipe at 40 outposts with comfortable supply. Rewards a bot that simply works: wins outposts, sets prices, keeps shelves stocked.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 7,
+      "population": 6380,
+      "populationMinMax": [
+        330,
+        660
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 13,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 27,
+        "2": 13
+      },
+      "shelfMinMax": [
+        330,
+        660
+      ],
+      "drillPriceMinMax": [
+        19,
+        23
+      ],
+      "reservationPrice": 61.7,
+      "drillCapacity": 13237,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.25
+    }
+  },
+  {
+    "file": "round-2-the-squeeze.zip",
+    "mapName": "T Round 2 - The Squeeze",
+    "group": "round",
+    "why": "Supply is short (70% of peak demand) with a wide price spread, and tribes are more crowded. Rewards contract strategy: who secures cheap capacity early, who pays to jump the queue, who avoids overflow.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 9,
+      "drills": 6,
+      "population": 7020,
+      "populationMinMax": [
+        520,
+        980
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 3,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 37,
+        "2": 3
+      },
+      "shelfMinMax": [
+        520,
+        980
+      ],
+      "drillPriceMinMax": [
+        14,
+        34
+      ],
+      "reservationPrice": 69.5,
+      "drillCapacity": 8156,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.7
+    }
+  },
+  {
+    "file": "round-3-the-frontier.zip",
+    "mapName": "T Round 3 - The Frontier",
+    "group": "round",
+    "why": "Unequal world: steep tribe sizes, more overlap, uneven shelves, fewer outposts per tribe. Rewards valuation: telling a prize outpost from a trap in the auction, and adapting price per tribe.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 19,
+      "drills": 7,
+      "population": 6270,
+      "populationMinMax": [
+        70,
+        1140
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 15,
+      "maxTribesPerOutpost": 3,
+      "outpostsByTribeCount": {
+        "1": 25,
+        "2": 13,
+        "3": 2
+      },
+      "shelfMinMax": [
+        50,
+        1600
+      ],
+      "drillPriceMinMax": [
+        21,
+        26
+      ],
+      "reservationPrice": 71.1,
+      "drillCapacity": 10407,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.0
+    }
+  },
+  {
+    "file": "scarce-half.zip",
+    "mapName": "T Half Rations",
+    "group": "scarcity",
+    "why": "20 outposts for 20 houses: with a cap of 2, half the houses can end with none.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 20,
+      "tribes": 6,
+      "drills": 7,
+      "population": 6650,
+      "populationMinMax": [
+        720,
+        1510
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 6,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 14,
+        "2": 6
+      },
+      "shelfMinMax": [
+        720,
+        1510
+      ],
+      "drillPriceMinMax": [
+        19,
+        23
+      ],
+      "reservationPrice": 63.0,
+      "drillCapacity": 12475,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "scarce-quarter.zip",
+    "mapName": "T Short Straws",
+    "group": "scarcity",
+    "why": "5 outposts for 20 houses: at least 15 houses end with no outpost at all.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 5,
+      "tribes": 1,
+      "drills": 7,
+      "population": 8580,
+      "populationMinMax": [
+        8580,
+        8580
+      ],
+      "outpostsPerTribeMinMax": [
+        5,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 5
+      },
+      "shelfMinMax": [
+        8580,
+        8580
+      ],
+      "drillPriceMinMax": [
+        21,
+        26
+      ],
+      "reservationPrice": 69.0,
+      "drillCapacity": 16095,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "scarce-one.zip",
+    "mapName": "T Last Well",
+    "group": "scarcity",
+    "why": "A single outpost for 20 houses: one winner, everyone else has nothing to trade.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 1,
+      "tribes": 1,
+      "drills": 7,
+      "population": 5580,
+      "populationMinMax": [
+        5580,
+        5580
+      ],
+      "outpostsPerTribeMinMax": [
+        1,
+        1
+      ],
+      "singleOutpostTribes": 1,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 1
+      },
+      "shelfMinMax": [
+        5580,
+        5580
+      ],
+      "drillPriceMinMax": [
+        20,
+        26
+      ],
+      "reservationPrice": 69.4,
+      "drillCapacity": 10466,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "exact-fit.zip",
+    "mapName": "T No Slack",
+    "group": "scarcity",
+    "why": "40 outposts for 20 houses with a cap of 2: every outpost left unsold leaves a house short.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 10,
+      "drills": 7,
+      "population": 7410,
+      "populationMinMax": [
+        430,
+        920
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 0,
+      "maxTribesPerOutpost": 1,
+      "outpostsByTribeCount": {
+        "1": 40
+      },
+      "shelfMinMax": [
+        430,
+        920
+      ],
+      "drillPriceMinMax": [
+        18,
+        25
+      ],
+      "reservationPrice": 63.4,
+      "drillCapacity": 13899,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "overlap-4.zip",
+    "mapName": "T Four Corners",
+    "group": "overlap",
+    "why": "Some outposts serve 4 tribes: one shelf split four ways, four sets of rivals.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 20,
+      "drills": 7,
+      "population": 7120,
+      "populationMinMax": [
+        230,
+        450
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 23,
+      "maxTribesPerOutpost": 4,
+      "outpostsByTribeCount": {
+        "1": 17,
+        "2": 12,
+        "3": 7,
+        "4": 4
+      },
+      "shelfMinMax": [
+        230,
+        450
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 70.3,
+      "drillCapacity": 13357,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "overlap-5.zip",
+    "mapName": "T Five Ways",
+    "group": "overlap",
+    "why": "Outposts serve up to 5 tribes, and most serve at least 3.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 32,
+      "drills": 7,
+      "population": 6630,
+      "populationMinMax": [
+        130,
+        280
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 34,
+      "maxTribesPerOutpost": 5,
+      "outpostsByTribeCount": {
+        "1": 6,
+        "2": 4,
+        "3": 15,
+        "4": 8,
+        "5": 7
+      },
+      "shelfMinMax": [
+        140,
+        280
+      ],
+      "drillPriceMinMax": [
+        18,
+        24
+      ],
+      "reservationPrice": 60.9,
+      "drillCapacity": 12437,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "hub-all.zip",
+    "mapName": "T The Hub",
+    "group": "overlap",
+    "why": "Every outpost serves every one of 6 tribes: the most extreme overlap possible.",
+    "suggestedGame": {
+      "houses": 12,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 24,
+      "tribes": 6,
+      "drills": 7,
+      "population": 3960,
+      "populationMinMax": [
+        540,
+        820
+      ],
+      "outpostsPerTribeMinMax": [
+        24,
+        24
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 24,
+      "maxTribesPerOutpost": 6,
+      "outpostsByTribeCount": {
+        "6": 24
+      },
+      "shelfMinMax": [
+        820,
+        820
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 67.3,
+      "drillCapacity": 7427,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-std-b.zip",
+    "mapName": "T Forty Std B",
+    "group": "forty",
+    "why": "Standard recipe, 20 houses x 2, a second random draw.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 7,
+      "population": 6960,
+      "populationMinMax": [
+        380,
+        700
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 11,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 29,
+        "2": 11
+      },
+      "shelfMinMax": [
+        380,
+        700
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 69.0,
+      "drillCapacity": 13057,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-std-c.zip",
+    "mapName": "T Forty Std C",
+    "group": "forty",
+    "why": "Standard recipe, 20 houses x 2, a third random draw.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6320,
+      "populationMinMax": [
+        360,
+        700
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 7,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 33,
+        "2": 7
+      },
+      "shelfMinMax": [
+        360,
+        700
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 68.6,
+      "drillCapacity": 11855,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-std-d.zip",
+    "mapName": "T Forty Std D",
+    "group": "forty",
+    "why": "Standard recipe, 20 houses x 2, a fourth random draw.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 7230,
+      "populationMinMax": [
+        400,
+        700
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 7,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 33,
+        "2": 7
+      },
+      "shelfMinMax": [
+        400,
+        700
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 69.0,
+      "drillCapacity": 13562,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-std-e.zip",
+    "mapName": "T Forty Std E",
+    "group": "forty",
+    "why": "Standard recipe, 20 houses x 2, a fifth random draw.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6060,
+      "populationMinMax": [
+        380,
+        670
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        380,
+        670
+      ],
+      "drillPriceMinMax": [
+        18,
+        24
+      ],
+      "reservationPrice": 63.0,
+      "drillCapacity": 11367,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-16.zip",
+    "mapName": "T Forty for 16",
+    "group": "forty",
+    "why": "40 outposts sized for 16 houses (2.5 each): less population, 8 outposts spare at a cap of 2.",
+    "suggestedGame": {
+      "houses": 16,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 11,
+      "drills": 7,
+      "population": 5880,
+      "populationMinMax": [
+        310,
+        660
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 5,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 35,
+        "2": 5
+      },
+      "shelfMinMax": [
+        310,
+        660
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 66.4,
+      "drillCapacity": 11029,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-25.zip",
+    "mapName": "T Forty for 25",
+    "group": "forty",
+    "why": "40 outposts sized for 25 houses: more population per outpost, and 10 house slots too few at a cap of 2.",
+    "suggestedGame": {
+      "houses": 25,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 8080,
+      "populationMinMax": [
+        450,
+        930
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 10,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 30,
+        "2": 10
+      },
+      "shelfMinMax": [
+        450,
+        930
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 66.0,
+      "drillCapacity": 15156,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-3-per-tribe.zip",
+    "mapName": "T Forty Sparse",
+    "group": "forty",
+    "why": "40 outposts, 3 per tribe: more tribes, fewer rivals in each.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 17,
+      "drills": 7,
+      "population": 6570,
+      "populationMinMax": [
+        270,
+        530
+      ],
+      "outpostsPerTribeMinMax": [
+        2,
+        3
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 10,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 30,
+        "2": 10
+      },
+      "shelfMinMax": [
+        270,
+        530
+      ],
+      "drillPriceMinMax": [
+        20,
+        24
+      ],
+      "reservationPrice": 69.9,
+      "drillCapacity": 12325,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-6-per-tribe.zip",
+    "mapName": "T Forty Dense",
+    "group": "forty",
+    "why": "40 outposts, 6 per tribe: fewer tribes, more rivals in each.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 8,
+      "drills": 7,
+      "population": 7200,
+      "populationMinMax": [
+        540,
+        1140
+      ],
+      "outpostsPerTribeMinMax": [
+        6,
+        6
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        540,
+        1140
+      ],
+      "drillPriceMinMax": [
+        19,
+        26
+      ],
+      "reservationPrice": 69.4,
+      "drillCapacity": 13505,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-tight-supply.zip",
+    "mapName": "T Forty Tight",
+    "group": "forty",
+    "why": "40 outposts with drill capacity just under peak demand (0.9).",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 6590,
+      "populationMinMax": [
+        350,
+        720
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 9,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 31,
+        "2": 9
+      },
+      "shelfMinMax": [
+        350,
+        720
+      ],
+      "drillPriceMinMax": [
+        18,
+        23
+      ],
+      "reservationPrice": 63.0,
+      "drillCapacity": 9844,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 0.9
+    }
+  },
+  {
+    "file": "forty-loose-supply.zip",
+    "mapName": "T Forty Loose",
+    "group": "forty",
+    "why": "40 outposts with drill capacity 1.6x peak demand.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 13,
+      "drills": 7,
+      "population": 6450,
+      "populationMinMax": [
+        360,
+        670
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 12,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 28,
+        "2": 12
+      },
+      "shelfMinMax": [
+        360,
+        670
+      ],
+      "drillPriceMinMax": [
+        19,
+        25
+      ],
+      "reservationPrice": 62.1,
+      "drillCapacity": 17132,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.6
+    }
+  },
+  {
+    "file": "forty-wide-prices.zip",
+    "mapName": "T Forty Spread",
+    "group": "forty",
+    "why": "40 outposts, drill prices and capacities vary +-45% instead of +-20%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 11,
+      "drills": 7,
+      "population": 6480,
+      "populationMinMax": [
+        420,
+        810
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 5,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 35,
+        "2": 5
+      },
+      "shelfMinMax": [
+        420,
+        810
+      ],
+      "drillPriceMinMax": [
+        14,
+        32
+      ],
+      "reservationPrice": 64.3,
+      "drillCapacity": 12155,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-more-overlap.zip",
+    "mapName": "T Forty Shared",
+    "group": "forty",
+    "why": "40 outposts, 40% serve two tribes instead of 21%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 14,
+      "drills": 7,
+      "population": 6660,
+      "populationMinMax": [
+        310,
+        610
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 18,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 22,
+        "2": 18
+      },
+      "shelfMinMax": [
+        310,
+        610
+      ],
+      "drillPriceMinMax": [
+        18,
+        25
+      ],
+      "reservationPrice": 64.3,
+      "drillCapacity": 12494,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-uneven-tribes.zip",
+    "mapName": "T Forty Uneven",
+    "group": "forty",
+    "why": "40 outposts, tribe sizes vary +-70% instead of +-37%.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 7,
+      "population": 7290,
+      "populationMinMax": [
+        200,
+        920
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        5
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 10,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 30,
+        "2": 10
+      },
+      "shelfMinMax": [
+        200,
+        920
+      ],
+      "drillPriceMinMax": [
+        21,
+        26
+      ],
+      "reservationPrice": 68.6,
+      "drillCapacity": 13675,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-ten-drills.zip",
+    "mapName": "T Forty Ten Drills",
+    "group": "forty",
+    "why": "40 outposts, 10 smaller drills instead of 7.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 10,
+      "population": 6280,
+      "populationMinMax": [
+        380,
+        710
+      ],
+      "outpostsPerTribeMinMax": [
+        3,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 7,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 33,
+        "2": 7
+      },
+      "shelfMinMax": [
+        380,
+        710
+      ],
+      "drillPriceMinMax": [
+        18,
+        26
+      ],
+      "reservationPrice": 66.9,
+      "drillCapacity": 11780,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  },
+  {
+    "file": "forty-four-drills.zip",
+    "mapName": "T Forty Four Drills",
+    "group": "forty",
+    "why": "40 outposts, 4 large drills instead of 7.",
+    "suggestedGame": {
+      "houses": 20,
+      "auctionMaxStoresPerTeam": 2,
+      "demandPerCustomer": 1.66
+    },
+    "stats": {
+      "outposts": 40,
+      "tribes": 12,
+      "drills": 4,
+      "population": 6810,
+      "populationMinMax": [
+        360,
+        740
+      ],
+      "outpostsPerTribeMinMax": [
+        4,
+        4
+      ],
+      "singleOutpostTribes": 0,
+      "multiTribeOutposts": 8,
+      "maxTribesPerOutpost": 2,
+      "outpostsByTribeCount": {
+        "1": 32,
+        "2": 8
+      },
+      "shelfMinMax": [
+        360,
+        740
+      ],
+      "drillPriceMinMax": [
+        21,
+        24
+      ],
+      "reservationPrice": 67.5,
+      "drillCapacity": 12775,
+      "outpostsDrawnOutsideATribe": 0,
+      "supplyToPeakDemand": 1.13
+    }
+  }
+]

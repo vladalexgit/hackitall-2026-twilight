@@ -1,0 +1,9 @@
+.venv/
+logs/
+ckpt/
+data/
+__pycache__/
+*.log
+*.pt
+*.npz
+ckpt_night1/

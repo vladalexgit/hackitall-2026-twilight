@@ -1,0 +1,3 @@
+[submodule "SpiceRush"]
+	path = SpiceRush
+	url = https://github.com/lmarsanu/SpiceRush
